@@ -214,7 +214,7 @@ function completeJsonLd(
   if (types.includes("WebPage") && !node.author && brandAuthor) {
     node.author = brandAuthor;
   }
-  if (types.includes("WebPage") && !node.dateModified && ctx.date) node.dateModified = ctx.date;
+  if ((types.includes("WebPage") || types.includes("FAQPage") || types.includes("AboutPage") || types.includes("ContactPage")) && !node.dateModified && ctx.date) node.dateModified = ctx.date;
   for (const [key, child] of Object.entries(node)) {
     if (key === "itemListElement") continue;
     node[key] = completeJsonLd(child, ctx);

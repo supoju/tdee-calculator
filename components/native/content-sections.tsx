@@ -59,7 +59,11 @@ function renderTable(table: PageTable, secId: string) {
             {row.cells.map((cell, j) =>
               j === 0 ? (
                 <th key={j} scope="row">
-                  {renderMarkdown(cell, `${secId}-t${i}-${j}`)}
+                  {row.sourceUrl ? (
+                    <a href={row.sourceUrl}>{renderMarkdown(cell, `${secId}-t${i}-${j}`)}</a>
+                  ) : (
+                    renderMarkdown(cell, `${secId}-t${i}-${j}`)
+                  )}
                 </th>
               ) : (
                 <td key={j}>{renderMarkdown(cell, `${secId}-t${i}-${j}`)}</td>
@@ -73,6 +77,31 @@ function renderTable(table: PageTable, secId: string) {
   );
 }
 
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+function formatDay(iso: string): string {
+  const [y, m, d] = iso.split("-").map(Number);
+  if (!y || !m || !d) return iso;
+  return `${d} ${MONTHS[m - 1]} ${y}`;
+}
+
+/** The page's own freshness claim (table lastCheckedAt / row observedAt),
+ *  rendered as a visible last-updated marker — the copy prints these dates
+ *  ("as of 2 Dec 2026") and the page must show when its figures were read. */
+function latestDate(content: PageContent): string | null {
+  let best: string | null = null;
+  const take = (value: unknown) => {
+    if (typeof value !== "string") return;
+    const match = value.match(/\d{4}-\d{2}-\d{2}/);
+    if (match && (!best || match[0] > best)) best = match[0];
+  };
+  for (const sec of content.sections ?? []) {
+    take(sec.table?.lastCheckedAt);
+    for (const row of sec.table?.rows ?? []) take(row.observedAt);
+  }
+  return best;
+}
+
 export function ContentSections({
   content,
   closingCta,
@@ -83,6 +112,7 @@ export function ContentSections({
   const sections = content.sections ?? [];
   const faq = content.faq ?? [];
   const ctas = content.ctas ?? [];
+  const updated = latestDate(content);
   return (
     <>
       {sections.map((sec) => (
@@ -102,6 +132,11 @@ export function ContentSections({
           {sec.table ? renderTable(sec.table, sec.id) : null}
         </section>
       ))}
+      {updated ? (
+        <p className="t-small" style={{ color: "var(--text-muted)", margin: "20px 0 0" }}>
+          Last updated <time dateTime={updated}>{formatDay(updated)}</time>
+        </p>
+      ) : null}
       {faq.length ? (
         <section id="faq">
           <h2 className="t-h2">Frequently asked questions</h2>
