@@ -328,7 +328,7 @@ function TdeeTool() {
 export function HomeNative({ content }: NativeRouteProps) {
   return (
     <>
-      <style dangerouslySetInnerHTML={{ __html: homeStyles }} />
+      <style>{homeStyles}</style>
       <main>
         <header className="hero-row">
           <div>
@@ -361,7 +361,7 @@ export function HomeNative({ content }: NativeRouteProps) {
 export function PricingNative({ content }: NativeRouteProps) {
   return (
     <>
-      <style dangerouslySetInnerHTML={{ __html: homeStyles }} />
+      <style>{homeStyles}</style>
       <main>
         <header className="hero-row">
           <div>
