@@ -187,9 +187,9 @@ export function TdeeTool() {
         >
           <div className="form-col">
             <div className="pair2">
-              <div className="seg" role="radiogroup" aria-label="Sex">
+              <div data-tool-input="sex" className="seg" role="radiogroup" aria-label="Sex">
                 <label className="seg-item">
-                  <input data-tool-input="sex"
+                  <input
                     type="radio"
                     name="sex"
                     value="male"
@@ -298,9 +298,9 @@ export function TdeeTool() {
             <div className="pair2">
               <div className="field">
                 <span className="t-small">Units</span>
-                <div className="chip-row" role="radiogroup" aria-label="Units">
+                <div data-tool-input="units" className="chip-row" role="radiogroup" aria-label="Units">
                   <label className="chip">
-                    <input data-tool-input="units"
+                    <input
                       type="radio"
                       name="units"
                       value="imperial"
@@ -340,10 +340,10 @@ export function TdeeTool() {
 
             <div className="field">
               <span className="t-small">Goal</span>
-              <div className="chip-row goal-chips" role="radiogroup" aria-label="Goal">
+              <div data-tool-input="goal" className="chip-row goal-chips" role="radiogroup" aria-label="Goal">
                 {GOALS.map((g) => (
                   <label key={g.value} className="chip">
-                    <input data-tool-input="goal"
+                    <input
                       type="radio"
                       name="goal"
                       value={g.value}
@@ -380,7 +380,7 @@ export function TdeeTool() {
               <span className="activity-caption">{activityLabel(activity)}</span>
             </label>
 
-            <button type="submit" className="btn-primary calc-btn">
+            <button type="submit" className="btn-primary calc-btn" data-jtbd-action="calculate">
               Calculate
             </button>
 
