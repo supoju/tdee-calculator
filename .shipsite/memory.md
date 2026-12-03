@@ -14,6 +14,7 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
+- 2026-12-03 · Maker chose build: Fix all 8 blocking findings and the 4 missing/partial promise gaps in one build pass. When done: (1) The calculator form and result well on / carry data-capabil — why: All 8 blocking findings and 4 promise gaps trace to one cause: the build did not implement what the tool-specs, approved drafts and copy-freeze specify. The data-capability attributes are the platform's standard way to find and drive tools (from run_c2ebabb9-e5c)
 - 2026-12-03 · Maker chose build: Fix the prerender failure for /pricing/: register a native route component for `/pricing/` in the `nativeRoutes` object in `components/PageRenderer.tsx` so the — why: The build check fails at prerender because components/PageRenderer.tsx:270 throws `native_route_missing:/pricing/` — the `nativeRoutes` lookup at line 268 (`nativeRoutes[normalizeRoutePath(route.path)] ?? nativeRoutes[route.path]`) returns (from run_3637c9fa-091)
 - 2026-12-03 · TDEE 样例（30 男、5'10"、180 磅、×1.375）出维持 2,451 / BMR 1,783；目标预设 −500/0/+500 = 1,951/2,451/2,951。 — why: 冻结方案 T2 与冻结文案 "a surplus of about the same size" 都是 +500；旧记忆的「增 300 为 2,751」在竞品拆解里没有出处（三家增肌档是 +250/+500/+1000），按冻结方案执行。 (from run_2a89541d-602-design)
 
