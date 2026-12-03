@@ -1,0 +1,390 @@
+{
+  "title": "TDEE Calculator — Free Daily Calorie Calculator",
+  "description": "Free TDEE calculator: get your maintenance calories, goal calories and macros in one screen. Mifflin-St Jeor or Katch-McArdle — no sign-up.",
+  "h1": "TDEE Calculator: Your Daily Calorie Target",
+  "heroText": "You came for one number to eat to, not a wall of formulas. Put in your age, sex, height, weight and how active you are: this TDEE calculator gives your maintenance calories and the target for losing or adding weight, with example macro grams to match. It is [free to use with no sign-up](/pricing/), and the sums run in your browser. The [privacy policy](/privacy/) covers the details.",
+  "ctas": [
+    {
+      "label": "Get my daily calories",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See how the math works",
+      "href": "/methodology/",
+      "primary": false
+    },
+    {
+      "label": "Calculate my TDEE now",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculator",
+      "title": "What goes in and comes out",
+      "body": "Put in the numbers the sum needs and the result appears in the same second: your maintenance calories first, then the target for your goal, then the macro grams, in the same order whichever formula runs. The [methodology](/methodology/) lays out the maths behind the number.",
+      "items": [
+        {
+          "title": "Your numbers",
+          "body": "Body size, age and sex feed the resting sum. Metric and imperial both work: kilos and pounds, centimetres and feet and inches."
+        },
+        {
+          "title": "Your activity",
+          "body": "The one input you choose rather than measure; the rungs are set out below."
+        },
+        {
+          "title": "The goal you are aiming at",
+          "body": "Losing, holding or adding weight sets the target above or below your maintenance calories. You also get rough macro grams to aim at."
+        },
+        {
+          "title": "Body fat, optional",
+          "body": "Add a body fat percentage and the resting sum runs on lean body mass. That percentage is the least certain thing you will type in."
+        }
+      ]
+    },
+    {
+      "id": "what-tdee",
+      "title": "What TDEE means",
+      "body": "TDEE stands for total daily energy expenditure: every calorie your body burns in 24 hours, from keeping your heart beating to walking to the car. For most adults the total lands between 1,800 and 3,200 calories a day.",
+      "items": [
+        {
+          "title": "Rest, or basal metabolic rate",
+          "body": "The largest share of the day's burn for most people: 60 to 70 percent."
+        },
+        {
+          "title": "Movement",
+          "body": "Walking, training, fidgeting, your job: everything the body does beyond rest."
+        },
+        {
+          "title": "Digestion",
+          "body": "About 10 percent of what you eat goes back into processing it, and protein costs the most to digest."
+        }
+      ]
+    },
+    {
+      "id": "formulas",
+      "title": "Which formula runs",
+      "body": "Two published equations do the resting part of the sum. Both are printed below in the form the calculator runs.",
+      "items": [
+        {
+          "title": "Mifflin-St Jeor, the default",
+          "body": "Rest = 10 × weight in kg + 6.25 × height in cm − 5 × age, +5 for men or −161 for women. Research cited in [a college article on TDEE and weight loss](https://www.ctcd.edu/sites/myctcd/discover/news.html?p=tdee-calculator-for-weight-loss-in-2026-can-one-number-really-change-how-you-lose-fat-69b3a74f3d01c) suggests it fits modern adults better than older equations."
+        },
+        {
+          "title": "Katch-McArdle, on lean body mass",
+          "body": "Rest = 370 + 21.6 × lean body mass in kg, where lean body mass is your weight minus its fat share. Of the two formulas here only this one is built on it, as [a telehealth guide to TDEE](https://www.hims.com/blog/what-is-tdee) notes."
+        },
+        {
+          "title": "How the calculator chooses",
+          "body": "The result names which formula ran, so the number is never a mystery. Neither path is a guess: each one is the published equation for the inputs it needs."
+        }
+      ]
+    },
+    {
+      "id": "activity-levels",
+      "title": "Five activity multipliers",
+      "body": "Pick the tier that matches a normal week, not your best one. The five multipliers come from [tdeecalculator.org](https://tdeecalculator.org) (as of 2 Dec 2026). Read the descriptions rather than the labels when you choose.",
+      "table": {
+        "caption": "The multipliers that turn rest calories into a day's total",
+        "columns": [
+          "Activity level",
+          "Multiplier",
+          "What a normal week looks like"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Sedentary",
+              "1.2",
+              "Desk work, little structured exercise"
+            ],
+            "status": "working",
+            "recordKey": "activity-sedentary",
+            "evidenceRefs": [
+              "ev_088"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://tdeecalculator.org/"
+          },
+          {
+            "cells": [
+              "Lightly active",
+              "1.375",
+              "Light activity 1 to 3 days a week"
+            ],
+            "status": "working",
+            "recordKey": "activity-light",
+            "evidenceRefs": [
+              "ev_088"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://tdeecalculator.org/"
+          },
+          {
+            "cells": [
+              "Moderate",
+              "1.55",
+              "Training 3 to 5 days a week"
+            ],
+            "status": "working",
+            "recordKey": "activity-moderate",
+            "evidenceRefs": [
+              "ev_088"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://tdeecalculator.org/"
+          },
+          {
+            "cells": [
+              "Very active",
+              "1.725",
+              "Hard training 6 to 7 days a week"
+            ],
+            "status": "working",
+            "recordKey": "activity-very",
+            "evidenceRefs": [
+              "ev_088"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://tdeecalculator.org/"
+          },
+          {
+            "cells": [
+              "Athlete",
+              "1.9",
+              "Two-a-day training or physical labor"
+            ],
+            "status": "working",
+            "recordKey": "activity-athlete",
+            "evidenceRefs": [
+              "ev_088"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://tdeecalculator.org/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "goals",
+      "title": "Lose, hold or add",
+      "body": "A goal only shifts the daily target around the maintenance figure. The gaps below are set sizes, not a second metabolism calculation, and the result states both.",
+      "items": [
+        {
+          "title": "Lose weight",
+          "body": "Maintenance calories minus 500 a day. About a pound a week off the scale, the plainest steady pace."
+        },
+        {
+          "title": "Hold your weight",
+          "body": "Eat the maintenance calories figure."
+        },
+        {
+          "title": "Add weight",
+          "body": "A calorie surplus of about the same size, paired with training."
+        },
+        {
+          "title": "What the split looks like",
+          "body": "A workable split of the goal calories: about 30% protein, 40% carbohydrate, 30% fat."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "One worked example",
+      "body": "A 30-year-old man, 80 kg and 180 cm, trains four days a week. Same calculator, worked through by hand:",
+      "steps": [
+        {
+          "title": "Rest calories",
+          "body": "10 × 80 + 6.25 × 180 − 5 × 30 + 5 = 1,780 calories a day at rest."
+        },
+        {
+          "title": "The day's total",
+          "body": "1,780 × 1.55 = 2,759 calories a day."
+        },
+        {
+          "title": "Example macros",
+          "body": "The macro split from the goals above turns this total into about 207 g protein, 276 g carbs and 92 g fat."
+        }
+      ],
+      "image": {
+        "src": "/images/kitchen-scale.png",
+        "alt": "Ingredients being weighed on a kitchen scale",
+        "credit": "Ksenia Chernaya via Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/a-person-weighing-the-ingredients-on-the-bowl-7299855/"
+      }
+    },
+    {
+      "id": "limits",
+      "title": "What this number cannot do",
+      "body": "Every TDEE figure is an estimate built from population averages, not a measurement of your body. Treat it as a starting point to test against the scale.",
+      "items": [
+        {
+          "title": "Adult estimates",
+          "body": "These figures are starting points for adults, not targets for teenagers, pregnant women or anyone in clinical care. The [Terms of use](/terms/) set that out."
+        },
+        {
+          "title": "Not medical advice",
+          "body": "No calculator knows your labs, your medication or your history. A doctor or a registered dietitian reads those, and a good plan bends around the one you get from them."
+        },
+        {
+          "title": "Nothing is stored",
+          "body": "What you type is not kept: not in the page address, not on a server."
+        },
+        {
+          "title": "Body fat is guesswork",
+          "body": "Most people do not know their body fat percentage within several points. Scales and pictures estimate it crudely; up to 400 calories a day can separate two readings of the same body."
+        },
+        {
+          "title": "Who runs this",
+          "body": "TDEE Calculator is an independent site run by its owner. What you see is yours to use — corrections and questions go to the [about page](/about/) and the [contact page](/contact/)."
+        }
+      ]
+    },
+    {
+      "id": "next-step",
+      "title": "Run the numbers yourself",
+      "body": "The calculator at the top of this page does the whole sum from your details."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Should my daily target change on training days?",
+      "answer": "No. The activity figure you picked describes a whole week, so the target already averages hard training days and rest days. Eating to it every day is how the average holds."
+    },
+    {
+      "question": "How accurate is a TDEE calculator?",
+      "answer": "No estimate is exact, because the same body burns a little differently from day to day and every formula works from averages of large groups. Treat the figure as a target to test against your own scale, not a measurement."
+    },
+    {
+      "question": "Why is my TDEE different on another calculator?",
+      "answer": "Two calculators can disagree over three choices: the equation behind your resting figure, the activity multiplier picked for your week, and how each one rounds."
+    },
+    {
+      "question": "Is TDEE the same as BMR?",
+      "answer": "No. BMR is the lying-still part of the burn. TDEE is the full day: that resting part plus movement and digestion."
+    },
+    {
+      "question": "Do I need to track macros to lose weight?",
+      "answer": "No. The calorie target does the deciding. The macro grams give the day a workable shape and are worth following loosely, but the weight change follows the calories."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "TDEE Calculator",
+        "description": "Free TDEE calculator: get your maintenance calories, goal calories and macros in one screen. Mifflin-St Jeor or Katch-McArdle — no sign-up.",
+        "applicationCategory": "HealthApplication",
+        "url": "https://site.example/",
+        "isAccessibleForFree": true
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Should my daily target change on training days?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The activity figure you picked describes a whole week, so the target already averages hard training days and rest days. Eating to it every day is how the average holds."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How accurate is a TDEE calculator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No estimate is exact, because the same body burns a little differently from day to day and every formula works from averages of large groups. Treat the figure as a target to test against your own scale, not a measurement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is my TDEE different on another calculator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Two calculators can disagree over three choices: the equation behind your resting figure, the activity multiplier picked for your week, and how each one rounds."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is TDEE the same as BMR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. BMR is the lying-still part of the burn. TDEE is the full day: that resting part plus movement and digestion."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to track macros to lose weight?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The calorie target does the deciding. The macro grams give the day a workable shape and are worth following loosely, but the weight change follows the calories."
+            }
+          }
+        ]
+      }
+    ],
+    "@type": [
+      "SoftwareApplication",
+      "FAQPage"
+    ],
+    "name": "TDEE Calculator",
+    "description": "Free TDEE calculator: get your maintenance calories, goal calories and macros in one screen. Mifflin-St Jeor or Katch-McArdle — no sign-up.",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "Any modern browser",
+    "featureList": "maintenance calories, goal calories, macro grams, Mifflin-St Jeor and Katch-McArdle formulas",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Should my daily target change on training days?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The activity figure you picked describes a whole week, so the target already averages hard training days and rest days. Eating to it every day is how the average holds."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How accurate is a TDEE calculator?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No estimate is exact, because the same body burns a little differently from day to day and every formula works from averages of large groups. Treat the figure as a target to test against your own scale, not a measurement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is my TDEE different on another calculator?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Two calculators can disagree over three choices: the equation behind your resting figure, the activity multiplier picked for your week, and how each one rounds."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is TDEE the same as BMR?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. BMR is the lying-still part of the burn. TDEE is the full day: that resting part plus movement and digestion."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to track macros to lose weight?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The calorie target does the deciding. The macro grams give the day a workable shape and are worth following loosely, but the weight change follows the calories."
+        }
+      }
+    ]
+  },
+  "hero": {
+    "src": "/images/feet-scale.png",
+    "alt": "Person checking their weight on bathroom scales",
+    "caption": "Your weight is one of the numbers the estimate reads.",
+    "credit": "SHVETS production via Pexels",
+    "sourceUrl": "https://www.pexels.com/photo/woman-checking-weight-on-scales-in-studio-6975468/"
+  }
+}

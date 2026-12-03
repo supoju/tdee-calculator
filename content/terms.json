@@ -1,0 +1,64 @@
+{
+  "title": "TDEE Calculator Terms of Use",
+  "description": "The terms for using TDEE Calculator: the numbers are estimates from published equations, not medical advice, and the site is provided as is for your own planning.",
+  "h1": "Terms of Use",
+  "heroText": "These terms cover your use of TDEE Calculator and its results. They are short, and each section states one rule or one limit.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "using-the-tool",
+      "title": "Using the tool",
+      "body": "You may use TDEE Calculator for your own planning and your own work. Use it lawfully, and do not try to disrupt the site.",
+      "items": [
+        {
+          "title": "What it costs",
+          "body": "What using the site costs is stated on the [pricing page](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "estimates-not-advice",
+      "title": "Estimates, not advice",
+      "body": "Every number here comes from published equations ([how they are worked out](/methodology/)). They are general information, not medical, dietary or professional advice, and using the site creates no professional relationship.",
+      "items": [
+        {
+          "title": "Your decisions",
+          "body": "What you eat, and any change to a medical treatment, stays between you and your doctor. Bring the numbers to them when the decision matters."
+        }
+      ]
+    },
+    {
+      "id": "no-warranties",
+      "title": "What the tool promises",
+      "body": "The tool is provided as it is, without a promise that it fits your case. Formulas and figures can change as research does."
+    },
+    {
+      "id": "independence",
+      "title": "Independence and names",
+      "body": "TDEE Calculator is an independent site run by its owner. It is not affiliated with, endorsed by or connected to any diet programme, fitness app, publisher or health organisation named on this site; those names identify what is being described."
+    },
+    {
+      "id": "changes-and-contact",
+      "title": "Changes and contact",
+      "body": "These terms can change, and the version on this page is the one that applies. Questions go through the [contact page](/contact/), and what happens to your data is in the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://site.example/terms/#article",
+    "headline": "Terms of Use",
+    "author": {
+      "@type": "Organization",
+      "name": "TDEE Calculator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "TDEE Calculator"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://site.example/terms/"
+    }
+  }
+}

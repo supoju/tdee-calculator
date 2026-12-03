@@ -1,0 +1,138 @@
+{
+  "title": "About This Calculator and Who Runs It — TDEE Calculator",
+  "description": "About TDEE Calculator: what the result means, how it is made in your browser, what the site leaves out, and who runs this independent site.",
+  "h1": "About This TDEE Calculator",
+  "heroText": "TDEE Calculator is a free daily calorie calculator for adults who want one number to eat to instead of a plan to follow. This page covers how a result is made, what the site leaves out on purpose, and who runs it.",
+  "ctas": [
+    {
+      "label": "Calculate your TDEE now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Write to the owner",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-a-result-is-made",
+      "title": "How a result is made",
+      "body": "You type in the measurements; the answer is worked out on the spot."
+    },
+    {
+      "id": "what-it-does-not-do",
+      "title": "What it does not do",
+      "body": "Three things are left out on purpose, so the tool stays one screen and one number.",
+      "items": [
+        {
+          "title": "No account",
+          "body": "There is no sign-up, profile or password. You come, you calculate, you leave."
+        },
+        {
+          "title": "No food log",
+          "body": "This site does not track meals, workouts or weight over time."
+        },
+        {
+          "title": "No meal plans",
+          "body": "It estimates a number. What you eat to reach it is your call or your dietitian's."
+        }
+      ]
+    },
+    {
+      "id": "who-runs-it",
+      "title": "Who runs it",
+      "body": "TDEE Calculator is an independent site run by its owner. Corrections and questions go to the owner through the [contact page](/contact/)."
+    },
+    {
+      "id": "try-the-calculator",
+      "title": "Get your number",
+      "body": "The steps above run on your own measurements in one screen."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What it reads",
+      "answer": "Your age, height, weight, sex, and the activity level that matches a typical week."
+    },
+    {
+      "question": "Where it runs",
+      "answer": "The calculation happens in your browser, so the calculator needs a reasonably current one."
+    },
+    {
+      "question": "What you get back",
+      "answer": "Resting calories, your total daily energy expenditure, and a daily target for your goal; the [methodology page](/methodology/) shows the formulas behind them."
+    },
+    {
+      "question": "What that means for you",
+      "answer": "Your numbers are not uploaded or stored, so a result is gone when you close the tab. The [privacy policy](/privacy/) covers what little the site does keep."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://site.example/about/#article",
+        "headline": "About This TDEE Calculator",
+        "author": {
+          "@type": "Organization",
+          "name": "TDEE Calculator"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "TDEE Calculator"
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://site.example/about/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/about/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What it reads",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your age, height, weight, sex, and the activity level that matches a typical week."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where it runs",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The calculation happens in your browser, so the calculator needs a reasonably current one."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What you get back",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Resting calories, your total daily energy expenditure, and a daily target for your goal; the methodology page (https://site.example/methodology/) shows the formulas behind them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What that means for you",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your numbers are not uploaded or stored, so a result is gone when you close the tab. The privacy policy (https://site.example/privacy/) covers what little the site does keep."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "hero": {
+    "src": "/images/desk-day.png",
+    "alt": "Sticky notes and office supplies on a work desk",
+    "credit": "kaboompics via Pexels",
+    "sourceUrl": "https://images.pexels.com/photos/5882647/pexels-photo-5882647.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+  }
+}

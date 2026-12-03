@@ -1,0 +1,16 @@
+{
+  "name": "TDEE Calculator",
+  "short_name": "TDEE Calculator",
+  "description": "Free TDEE calculator: get your maintenance calories, goal calories and macros in one screen. Mifflin-St Jeor or Katch-McArdle — no sign-up.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

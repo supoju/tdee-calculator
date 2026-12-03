@@ -1,0 +1,309 @@
+{
+  "title": "TDEE Formula Methodology: The Equations — TDEE Calculator",
+  "description": "How this TDEE calculator estimates total daily energy expenditure: the equations, the activity level factors, and how to check your result against real data.",
+  "h1": "Methodology: How Your Daily Calorie Number Is Made",
+  "heroText": "TDEE Calculator works like this: one published equation estimates the calories you burn at rest, one activity level covers your week, and your goal shifts the total. Below are the exact formulas, the numbers behind each step, and where the estimate stops being precise. If you only want the answer, the [calculator](/) applies all three to your own measurements.",
+  "ctas": [
+    {
+      "label": "Calculate your TDEE now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Ask the owner a question",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-the-estimate-is-built",
+      "title": "How the estimate is built",
+      "body": "Three steps turn your measurements into a daily calorie number. Each one is arithmetic you can check by hand.",
+      "steps": [
+        {
+          "title": "Resting calories from an equation",
+          "body": "A published formula estimates the calories your body burns at rest from your own measurements."
+        },
+        {
+          "title": "Times the activity level",
+          "body": "That resting figure is multiplied by the factor matching a typical week, which carries training, walking and physical work."
+        },
+        {
+          "title": "Adjusted to your goal",
+          "body": "The result is your total daily energy expenditure: the number your weight tends to hold at when you eat normally."
+        }
+      ]
+    },
+    {
+      "id": "the-equations",
+      "title": "The two equations",
+      "body": "Two published equations cover almost everyone who uses this page. The weight-based form comes from [the paper that published it in 1990](https://pubmed.ncbi.nlm.nih.gov/2305711); the lean-mass form from [the review that derived it](https://pubmed.ncbi.nlm.nih.gov/1957828).",
+      "table": {
+        "caption": "The two resting-metabolism equations behind the result",
+        "columns": [
+          "Equation",
+          "Formula (calories a day)",
+          "What it reads"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Mifflin-St Jeor, 1990",
+              "10 × weight in kg + 6.25 × height in cm − 5 × age in years, then +5 for men and −161 for women",
+              "Weight, height, age, sex"
+            ],
+            "status": "working",
+            "recordKey": "eq-mifflin-st-jeor-1990",
+            "evidenceRefs": [
+              "ev_631"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/2305711"
+          },
+          {
+            "cells": [
+              "Katch-McArdle, lean body mass",
+              "370 + 21.6 × lean body mass in kg",
+              "Weight and body fat percentage"
+            ],
+            "status": "working",
+            "recordKey": "eq-katch-mcardle-lean-mass",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/1957828"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "choosing-a-formula",
+      "title": "Which equation fits you",
+      "body": "These equations have been tested against measured metabolism more than once. A 2005 review of the four common forms found the Mifflin-St Jeor equation the most reliable for healthy adults ([Frankenfield and colleagues](https://pubmed.ncbi.nlm.nih.gov/15883556)).",
+      "items": [
+        {
+          "title": "Without a body-fat number",
+          "body": "Use the weight-based equation. It reads what most people can measure at home: a scale, a tape and a birthday."
+        },
+        {
+          "title": "With a body-fat number",
+          "body": "A scan or skinfold measurement gives lean body mass, which the lean-mass equation reads directly instead of treating all weight alike."
+        }
+      ]
+    },
+    {
+      "id": "activity-factors",
+      "title": "What the activity level multiplies",
+      "body": "An activity level turns resting calories into a week's movement. The factors below are the standard ones used with these equations ([where the factors come from](https://www.healthline.com/health/how-to-calculate-your-basal-metabolic-rate)); energy guidance is frank that a typical activity pattern estimates needs only imprecisely ([Recommended Dietary Allowances: Energy](https://www.ncbi.nlm.nih.gov/books/NBK234938)).",
+      "table": {
+        "caption": "Activity factors applied to resting calories",
+        "columns": [
+          "Factor",
+          "A typical week"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "1.2",
+              "Little to no exercise"
+            ],
+            "status": "working",
+            "recordKey": "activity-factor-1-2",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://www.healthline.com/health/how-to-calculate-your-basal-metabolic-rate"
+          },
+          {
+            "cells": [
+              "1.375",
+              "Light exercise 1 to 3 days a week"
+            ],
+            "status": "working",
+            "recordKey": "activity-factor-1-375",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://www.healthline.com/health/how-to-calculate-your-basal-metabolic-rate"
+          },
+          {
+            "cells": [
+              "1.55",
+              "Moderate exercise 6 to 7 days a week"
+            ],
+            "status": "working",
+            "recordKey": "activity-factor-1-55",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://www.healthline.com/health/how-to-calculate-your-basal-metabolic-rate"
+          },
+          {
+            "cells": [
+              "1.725",
+              "Hard exercise every day"
+            ],
+            "status": "working",
+            "recordKey": "activity-factor-1-725",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://www.healthline.com/health/how-to-calculate-your-basal-metabolic-rate"
+          },
+          {
+            "cells": [
+              "1.9",
+              "The top band: hard daily training on top of physical work"
+            ],
+            "status": "working",
+            "recordKey": "activity-factor-1-9",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://reference.medscape.com/calculator/846/mifflin-st-jeor-equation-calculator"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "turning-tdee-into-a-target",
+      "title": "From TDEE to a target",
+      "body": "Eat below your TDEE and you run a calorie deficit; eat above it and you gain weight. Either way the calories come from three macros, and the split is yours to set.",
+      "items": [
+        {
+          "title": "Calorie deficit",
+          "body": "The gap between your TDEE and what you eat. A gap of a few hundred calories a day is the part most people can hold for weeks."
+        },
+        {
+          "title": "Where the calories come from",
+          "body": "Protein and carbohydrate carry 4 calories a gram, fat carries 9, the values US food labels use ([the rule behind them](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9)). How you split it is preference and training load."
+        }
+      ],
+      "image": {
+        "src": "/images/kitchen-scale.png",
+        "alt": "Ingredients being weighed in a bowl on a kitchen scale",
+        "credit": "Ksenia Chernaya via Pexels",
+        "sourceUrl": "https://images.pexels.com/photos/7299855/pexels-photo-7299855.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    },
+    {
+      "id": "where-your-number-sits",
+      "title": "Where your number sits",
+      "body": "Federal dietary guidance publishes an adult range of estimated daily needs by age and sex. Compare your result with that band before you change your eating; a result that looks wrong is exactly what the [contact page](/contact/) is for.",
+      "table": {
+        "caption": "Estimated calorie needs a day for adults, from the Dietary Guidelines for Americans 2020–2025",
+        "columns": [
+          "Group",
+          "Estimated calories a day"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Women 19 to 30",
+              "1,800 to 2,400"
+            ],
+            "status": "working",
+            "recordKey": "dga-women-19-30",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf"
+          },
+          {
+            "cells": [
+              "Men 19 to 30",
+              "2,400 to 3,000"
+            ],
+            "status": "working",
+            "recordKey": "dga-men-19-30",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf"
+          },
+          {
+            "cells": [
+              "Women 31 to 59",
+              "1,600 to 2,200"
+            ],
+            "status": "working",
+            "recordKey": "dga-women-31-59",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "see-your-own-number",
+      "title": "See your own number",
+      "body": "Run the same three steps on your own numbers — no account needed."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How close is my TDEE to what I actually burn?",
+      "answer": "Treat it as a starting point, not a measurement. One study of 337 adults found the estimate unbiased on average, but any individual sits tens of calories either side of it ([the study](https://pubmed.ncbi.nlm.nih.gov/23631843)). Check the number against your own scale over two weeks."
+    },
+    {
+      "question": "Should I eat back the calories my training burns?",
+      "answer": "Not if the activity level you picked already counts that training. The factor is meant to carry your whole week, workouts included. Add exercise calories on top and the same session gets counted twice."
+    },
+    {
+      "question": "Why has my weight stopped moving?",
+      "answer": "Your TDEE falls as you get lighter, so a deficit that once worked stops working. Weigh weekly, and when the average holds still for two weeks, run the numbers again and lower the target a little."
+    },
+    {
+      "question": "What if I am pregnant, under 18, or managing a condition?",
+      "answer": "These equations describe adult metabolism at rest. Pregnancy, growth and medication change the picture, so the number does not cover those cases — a doctor or registered dietitian should set the target. The [terms of use](/terms/) explain the tool's limits."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://site.example/methodology/#article",
+        "headline": "Methodology: How Your Daily Calorie Number Is Made",
+        "author": {
+          "@type": "Organization",
+          "name": "TDEE Calculator"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "TDEE Calculator"
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://site.example/methodology/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/methodology/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How close is my TDEE to what I actually burn?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Treat it as a starting point, not a measurement. One study of 337 adults found the estimate unbiased on average, but any individual sits tens of calories either side of it (the study: https://pubmed.ncbi.nlm.nih.gov/23631843). Check the number against your own scale over two weeks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I eat back the calories my training burns?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not if the activity level you picked already counts that training. The factor is meant to carry your whole week, workouts included. Add exercise calories on top and the same session gets counted twice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why has my weight stopped moving?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your TDEE falls as you get lighter, so a deficit that once worked stops working. Weigh weekly, and when the average holds still for two weeks, run the numbers again and lower the target a little."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I am pregnant, under 18, or managing a condition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "These equations describe adult metabolism at rest. Pregnancy, growth and medication change the picture, so the number does not cover those cases — a doctor or registered dietitian should set the target. The terms of use (https://site.example/terms/) explain the tool's limits."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

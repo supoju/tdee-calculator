@@ -1,0 +1,189 @@
+{
+  "title": "TDEE Calculator Pricing — Free, Nothing to Buy",
+  "description": "TDEE Calculator is completely free: no subscription, no paid plans and no account. See what every calculation includes and how other tools compare.",
+  "h1": "TDEE Calculator Pricing: Free, Nothing to Buy",
+  "heroText": "If you came to check TDEE Calculator pricing, the answer fits in one word: nothing. This page sets out what every visitor gets, what the same job costs on other tools, and the billing questions worth settling before anyone trusts a free tool.",
+  "ctas": [
+    {
+      "label": "Get my daily calories",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See how the math works",
+      "href": "/methodology/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "What every visitor gets",
+      "body": "There are no tiers to choose between: one level of access covers the whole calculator. Here is what it includes.",
+      "items": [
+        {
+          "title": "TDEE Calculator",
+          "body": "A full TDEE estimate from your age, sex, height, weight and activity level: maintenance calories, the target for your goal, and macro grams to match."
+        },
+        {
+          "title": "No sign-up",
+          "body": "No account is asked: no email address, no password, and nothing caps how often you use it. ([What the site keeps](/privacy/) is short.)"
+        },
+        {
+          "title": "What is left out",
+          "body": "The whole calculator is open to every visitor: the five inputs, the body fat option, the three goal targets and the macro grams. Reports and helpers aimed at professional trainers are left out by choice. ([About the site](/about/).)"
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What the same job costs",
+      "body": "A price comparison is only worth reading with its source and date. Each row is what the tool's own page said when read on the date printed beside it.",
+      "table": {
+        "caption": "What other tools charge for the same job",
+        "columns": [
+          "Tool",
+          "What it is for",
+          "What it charges (as of 2 Dec 2026)"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "tdeecalculator.org",
+              "A full estimate with several published formulas to compare",
+              "Free, no paid tier on the page (as of 2 Dec 2026)"
+            ],
+            "status": "working",
+            "recordKey": "competitor-tdeecalculator-org",
+            "evidenceRefs": [
+              "ev_088"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://tdeecalculator.org/"
+          },
+          {
+            "cells": [
+              "calculator.net",
+              "A large collection of free online calculators, fitness among them",
+              "Free, supported by advertising (as of 2 Dec 2026)"
+            ],
+            "status": "working",
+            "recordKey": "competitor-calculator-net",
+            "evidenceRefs": [
+              "ev_193"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://www.calculator.net/about-us.html"
+          },
+          {
+            "cells": [
+              "MacroFactor",
+              "Day-by-day logging with automatic target changes",
+              "$11.99 /mo and up (as of 2 Dec 2026)"
+            ],
+            "status": "working",
+            "recordKey": "competitor-macrofactor",
+            "evidenceRefs": [
+              "ev_157",
+              "ev_111"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://help.macrofactorapp.com/en/articles/393-how-macrofactor-subscriptions-and-bundles-work"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing, cancelling and refunds",
+      "body": "These are the questions a page about money should settle in plain words. Anything else can be asked through the [contact page](/contact/); the calculator's numbers are estimates for adults, not medical advice."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will anything be billed monthly or yearly?",
+      "answer": "No. TDEE Calculator is free, no account is needed and nothing is for sale on this site. There is no monthly charge, no yearly charge and no renewal date to remember."
+    },
+    {
+      "question": "If there is nothing to buy, what is there to refund?",
+      "answer": "Nothing was charged, so there is nothing to refund. If money ever changed hands somewhere you expected to be this site, write through the form on the contact page and the owner will help work out what happened."
+    },
+    {
+      "question": "Who runs TDEE Calculator?",
+      "answer": "TDEE Calculator is an independent site run by its owner. The sums run in your browser."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        "name": "TDEE Calculator",
+        "description": "TDEE Calculator is completely free: no subscription, no paid plans and no account. See what every calculation includes and how other tools compare.",
+        "url": "https://site.example/pricing/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Will anything be billed monthly or yearly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. TDEE Calculator is free, no account is needed and nothing is for sale on this site. There is no monthly charge, no yearly charge and no renewal date to remember."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "If there is nothing to buy, what is there to refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nothing was charged, so there is nothing to refund. If money ever changed hands somewhere you expected to be this site, write through the form on the contact page and the owner will help work out what happened."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who runs TDEE Calculator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "TDEE Calculator is an independent site run by its owner. The sums run in your browser."
+            }
+          }
+        ]
+      }
+    ],
+    "@type": [
+      "Product",
+      "FAQPage"
+    ],
+    "name": "TDEE Calculator",
+    "description": "TDEE Calculator is completely free: no subscription, no paid plans and no account. See what every calculation includes and how other tools compare.",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Will anything be billed monthly or yearly?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. TDEE Calculator is free, no account is needed and nothing is for sale on this site. There is no monthly charge, no yearly charge and no renewal date to remember."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "If there is nothing to buy, what is there to refund?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nothing was charged, so there is nothing to refund. If money ever changed hands somewhere you expected to be this site, write through the form on the contact page and the owner will help work out what happened."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who runs TDEE Calculator?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "TDEE Calculator is an independent site run by its owner. The sums run in your browser."
+        }
+      }
+    ]
+  }
+}
