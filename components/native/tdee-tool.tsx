@@ -179,7 +179,6 @@ export function TdeeTool() {
         <form
           className="bench-grid"
           data-capability="tdee-calculator" data-operation="tool-spec" data-state={resultState}
-          data-state={resultState}
           noValidate
           onSubmit={(e) => {
             e.preventDefault();
