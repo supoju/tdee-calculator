@@ -6,725 +6,313 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "TDEE Calculator — Free Daily Calorie Calculator",
-    "description": "Free TDEE calculator: get your maintenance calories, goal calories and macros in one screen. Mifflin-St Jeor or Katch-McArdle — no sign-up.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "TDEE Calculator",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "25cb9f08eb7e0baa0a1b8af84d915a6d99f8587e7c5c152ab70d5044ccb8f6a6",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:5af1f1ce4579f66d33fbb2bdd62af923006bc8570fdf7846b992a85b87137051",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-03"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "TDEE Calculator Pricing — Free, Nothing to Buy",
-    "description": "TDEE Calculator is completely free: no subscription, no paid plans and no account. See what every calculation includes and how other tools compare.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "e20cbd70bd6aed7a1975b408a44d833e96252cc3143094932887bf3972cb22f7",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:9f638f85313933b63542a48537950938d15d9e680d0b0bf0d47da25378ca993f",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-03"
-  },
-  {
-    "path": "/methodology/",
-    "contentKey": "methodology",
-    "title": "TDEE Formula Methodology: The Equations — TDEE Calculator",
-    "description": "How this TDEE calculator estimates total daily energy expenditure: the equations, the activity level factors, and how to check your result against real data.",
-    "index": false,
-    "canonical": "/methodology/",
-    "navLabel": "Methodology",
-    "role": "article",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/methodology/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "96f00e5be03f79d5ce5193f89db51738c0f8e89159e6844bdc6d12f41e92b15a",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:d077944931a1c89430706805fffb1bd44342c0cee543f528f423db3e071876cc",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-03"
-  },
-  {
-    "path": "/about/",
-    "contentKey": "about",
-    "title": "About This Calculator and Who Runs It — TDEE Calculator",
-    "description": "About TDEE Calculator: what the result means, how it is made in your browser, what the site leaves out, and who runs this independent site.",
-    "index": false,
-    "canonical": "/about/",
-    "navLabel": "About",
-    "role": "about",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/about/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "feaccf8c7eb661a798fbd594f3ea10c9666e79bcbe3f28cf07ff6814f9d79d8d",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:7dd2956de4b7cc93ba222041a5c3c9dd7fc202a6bd77f34956992bd2fc0b99f1",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-03"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact TDEE Calculator: Send a Message",
-    "description": "Write to TDEE Calculator about a result that looks wrong, a feature you want, or a privacy question. The owner reads every message and replies by email.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "a7fd1c65f8495d2e9674b104f64e151c1c3114cc89d172106b08f982969dbe48",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:cc0795dd741175251078e14f3ad30423d0d50bc7ef82709823a70e25d490c70b",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-03"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "TDEE Calculator Privacy Policy",
-    "description": "How TDEE Calculator handles your data: the numbers you type are calculated on your device, and messages sent through the form go to the site's owner.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "0402591d7659705d959c83a70687ee7e8e4706a5a9b0faca565b2531666fb43d",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:08a7a4bc5a0760d858b51389de3162eb059ec7b64c7b193a55b53481b96e2714",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-03"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "TDEE Calculator Terms of Use",
-    "description": "The terms for using TDEE Calculator: the numbers are estimates from published equations, not medical advice, and the site is provided as is for your own planning.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "01eec77e3a8385b2cd6d21ff6c3f1863d86581ff1c84bb9edfb75758608bf963",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:51c88dc0acf1d5b5dc97739cdb53dc139f312af8f662b89fd657aff8ba1060e0",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-03"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "TDEE Calculator — Free Daily Calorie Calculator",
+      "description": "Free TDEE calculator: get your maintenance calories, goal calories and macros in one screen. Mifflin-St Jeor or Katch-McArdle — no sign-up.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "TDEE Calculator",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "25cb9f08eb7e0baa0a1b8af84d915a6d99f8587e7c5c152ab70d5044ccb8f6a6",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:5af1f1ce4579f66d33fbb2bdd62af923006bc8570fdf7846b992a85b87137051",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-03"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "TDEE Calculator Pricing — Free, Nothing to Buy",
+      "description": "TDEE Calculator is completely free: no subscription, no paid plans and no account. See what every calculation includes and how other tools compare.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "e20cbd70bd6aed7a1975b408a44d833e96252cc3143094932887bf3972cb22f7",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:9f638f85313933b63542a48537950938d15d9e680d0b0bf0d47da25378ca993f",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-03"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "title": "TDEE Formula Methodology: The Equations — TDEE Calculator",
+      "description": "How this TDEE calculator estimates total daily energy expenditure: the equations, the activity level factors, and how to check your result against real data.",
+      "index": false,
+      "canonical": "/methodology/",
+      "navLabel": "Methodology",
+      "role": "article",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/methodology/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "96f00e5be03f79d5ce5193f89db51738c0f8e89159e6844bdc6d12f41e92b15a",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:d077944931a1c89430706805fffb1bd44342c0cee543f528f423db3e071876cc",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-03"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About This Calculator and Who Runs It — TDEE Calculator",
+      "description": "About TDEE Calculator: what the result means, how it is made in your browser, what the site leaves out, and who runs this independent site.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "feaccf8c7eb661a798fbd594f3ea10c9666e79bcbe3f28cf07ff6814f9d79d8d",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:7dd2956de4b7cc93ba222041a5c3c9dd7fc202a6bd77f34956992bd2fc0b99f1",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-03"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact TDEE Calculator: Send a Message",
+      "description": "Write to TDEE Calculator about a result that looks wrong, a feature you want, or a privacy question. The owner reads every message and replies by email.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "a7fd1c65f8495d2e9674b104f64e151c1c3114cc89d172106b08f982969dbe48",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:cc0795dd741175251078e14f3ad30423d0d50bc7ef82709823a70e25d490c70b",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-03"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "TDEE Calculator Privacy Policy",
+      "description": "How TDEE Calculator handles your data: the numbers you type are calculated on your device, and messages sent through the form go to the site's owner.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "0402591d7659705d959c83a70687ee7e8e4706a5a9b0faca565b2531666fb43d",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:08a7a4bc5a0760d858b51389de3162eb059ec7b64c7b193a55b53481b96e2714",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-03"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "TDEE Calculator Terms of Use",
+      "description": "The terms for using TDEE Calculator: the numbers are estimates from published equations, not medical advice, and the site is provided as is for your own planning.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "01eec77e3a8385b2cd6d21ff6c3f1863d86581ff1c84bb9edfb75758608bf963",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:51c88dc0acf1d5b5dc97739cdb53dc139f312af8f662b89fd657aff8ba1060e0",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-03"
+    }
+  ],
   "nav": [
-  {
-    "label": "TDEE Calculator",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  },
-  {
-    "label": "Methodology",
-    "href": "/methodology/"
-  }
-],
+    {
+      "label": "TDEE Calculator",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    },
+    {
+      "label": "Methodology",
+      "href": "/methodology/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#ffffff",
-  "surface": "#f6f1e7",
-  "text": "#191713",
-  "accent": "#b0800a",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "A calculation bench on a colour field: headline and the subj",
-  "navigationModel": "A five-entry header strip (mark + wordmark left, links group",
-  "heroComposition": "First screen split by content: ink headline over the dayligh",
-  "radiusFamily": "near-square 4px corners, the geometry of printed labels",
-  "buttonGeometry": "flat filled rectangles: the primary is 52px tall with an ink",
-  "surfaceTreatment": "the white bench card floats on the ochre field by colour alo",
-  "dataDisplay": "tabular figures with thousands commas everywhere numbers com",
-  "iconLanguage": "no icon set: the only drawn marks are the ring-gap brand mar",
-  "sectionSequence": [
-    "calculator-the-bench-operands-activity-factors-on-the-control-calculate-result-well",
-    "what-tdee-what-the-day-s-total-is-made-of",
-    "formulas-the-two-equations-printed-as-sums",
-    "activity-levels-the-five-factors-in-one-table",
-    "goals-lose-hold-add-with-the-fixed-gaps",
-    "worked-example-one-sample-sum-written-out-line-by-line",
-    "limits-what-the-number-cannot-do",
-    "next-step-one-action-back-to-the-bench",
-    "faq-the-questions-still-open"
-  ],
-  "density": "compact",
-  "motion": "subtle",
-  "motionMotifs": [
-    "the answer figures settle into place in 150ms",
-    "the goal chips fill on press",
-    "the ochre row marker slides to the chosen activity tier"
-  ],
-  "typeScale": 1.5,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 72,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#ffffff",
     "surface": "#f6f1e7",
     "text": "#191713",
     "accent": "#b0800a",
-    "secondary": "#2f5d50",
-    "gradient": {
-      "angle": 165,
-      "from": "#f6f0e2",
-      "to": "#e7d9b6"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "A calculation bench on a colour field: headline and the subj",
+    "navigationModel": "A five-entry header strip (mark + wordmark left, links group",
+    "heroComposition": "First screen split by content: ink headline over the dayligh",
+    "radiusFamily": "near-square 4px corners, the geometry of printed labels",
+    "buttonGeometry": "flat filled rectangles: the primary is 52px tall with an ink",
+    "surfaceTreatment": "the white bench card floats on the ochre field by colour alo",
+    "dataDisplay": "tabular figures with thousands commas everywhere numbers com",
+    "iconLanguage": "no icon set: the only drawn marks are the ring-gap brand mar",
+    "sectionSequence": [
+      "calculator-the-bench-operands-activity-factors-on-the-control-calculate-result-well",
+      "what-tdee-what-the-day-s-total-is-made-of",
+      "formulas-the-two-equations-printed-as-sums",
+      "activity-levels-the-five-factors-in-one-table",
+      "goals-lose-hold-add-with-the-fixed-gaps",
+      "worked-example-one-sample-sum-written-out-line-by-line",
+      "limits-what-the-number-cannot-do",
+      "next-step-one-action-back-to-the-bench",
+      "faq-the-questions-still-open"
+    ],
+    "density": "compact",
+    "motion": "subtle",
+    "motionMotifs": [
+      "the answer figures settle into place in 150ms",
+      "the goal chips fill on press",
+      "the ochre row marker slides to the chosen activity tier"
+    ],
+    "typeScale": 1.5,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#ffffff",
+      "surface": "#f6f1e7",
+      "text": "#191713",
+      "accent": "#b0800a",
+      "secondary": "#2f5d50",
+      "gradient": {
+        "angle": 165,
+        "from": "#f6f0e2",
+        "to": "#e7d9b6"
+      },
+      "font": "\"Public Sans\", \"Helvetica Neue\", Arial, sans-serif",
+      "headingFont": "\"Zilla Slab\", Rockwell, Georgia, serif"
     },
-    "font": "\"Public Sans\", \"Helvetica Neue\", Arial, sans-serif",
-    "headingFont": "\"Zilla Slab\", Rockwell, Georgia, serif"
-  },
-  "variantDefaults": {
-    "tool": "one white card: operands in a two-column field grid on the l",
-    "hero": "display headline and one sentence on the brand field with th",
-    "table": "striped rows, tabular figures, current row ochre-marked"
-  },
-  "aestheticDirection": "daylight counter arithmetic",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.15,
-      "section": 1.3
+    "variantDefaults": {
+      "tool": "one white card: operands in a two-column field grid on the l",
+      "hero": "display headline and one sentence on the brand field with th",
+      "table": "striped rows, tabular figures, current row ochre-marked"
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1.1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.9,
-      "distance": 0.8,
-      "ease": "cubic-bezier(0.2,0,0.1,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "One number to eat to.",
-    "lede": "Type your age, height, weight and week; get the calories that hold your weight, the target for your goal, and macros to match."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "daylight counter arithmetic",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.15,
+        "section": 1.3
       },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "hero",
-                "variant": "ink headline at display size on the ochre field; the section",
-                "emphasis": "lead",
-                "motion": "none"
-              },
-              {
-                "type": "media",
-                "variant": "tall daylight crop of the scale, natural colour kept warm"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "tool",
-                "variant": "white bench card: the section heading, then operands in a tw",
-                "source": "calculator",
-                "emphasis": "lead",
-                "capability": "tdee-calculator",
-                "motion": "the answer figures settle 150ms on arrival, reduced-motion s"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "prose",
-            "variant": "reading measure with the three shares of the day's burn as q",
-            "source": "what-tdee",
-            "span": 7
-          },
-          {
-            "type": "cards",
-            "variant": "two equation cards printed as sums, no icons",
-            "source": "formulas",
-            "span": 5
-          }
-        ]
-      },
-      {
-        "type": "table",
-        "variant": "five factor rows, tabular figures, the chosen row ochre-stri",
-        "source": "activity-levels",
-        "mobilePresentation": "cards"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "cards",
-            "variant": "three goal rows showing the fixed gaps −500 / 0 / +500 as fi",
-            "source": "goals",
-            "span": 6
-          },
-          {
-            "type": "steps",
-            "variant": "three numbered lines of the sample sum, each line ending in",
-            "source": "worked-example",
-            "span": 6
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "prose",
-            "variant": "five plain paragraphs, metadata lines in the muted ink",
-            "source": "limits",
-            "span": 7
-          },
-          {
-            "type": "media",
-            "variant": "feet on the scale, tall crop beside the text",
-            "source": "limits",
-            "span": 5
-          }
-        ]
-      },
-      {
-        "type": "actions",
-        "variant": "one underlined action back to the bench, words taken from th",
-        "source": "next-step"
-      },
-      {
-        "type": "faq",
-        "variant": "definition list, questions bold, answers one paragraph each"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.9,
+        "distance": 0.8,
+        "ease": "cubic-bezier(0.2,0,0.1,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "the money question answered in the headline: ink display lin"
-        },
-        {
-          "type": "cards",
-          "variant": "three included-what-you-get blocks: the full calculator, no",
-          "source": "plans",
-          "emphasis": "lead"
-        },
-        {
-          "type": "table",
-          "variant": "dated comparison rows, tabular figures, source line under th",
-          "source": "comparison",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "faq",
-          "variant": "definition list, questions bold",
-          "source": "faq"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "One number to eat to.",
+      "lede": "Type your age, height, weight and week; get the calories that hold your weight, the target for your goal, and macros to match."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/methodology/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "article head: display title, one lede, one action to the ben"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "stack",
-              "span": 8,
-              "children": [
-                {
-                  "type": "steps",
-                  "variant": "three numbered lines, each ending in its figure",
-                  "source": "how-the-estimate-is-built"
-                },
-                {
-                  "type": "table",
-                  "variant": "the two equations printed as sums, tabular figures",
-                  "source": "the-equations",
-                  "mobilePresentation": "cards"
-                },
-                {
-                  "type": "cards",
-                  "variant": "two plain blocks: without a body-fat number, with one",
-                  "source": "choosing-a-formula"
-                },
-                {
-                  "type": "table",
-                  "variant": "factor rows, tabular figures",
-                  "source": "activity-factors",
-                  "mobilePresentation": "cards"
-                },
-                {
-                  "type": "prose",
-                  "source": "turning-tdee-into-a-target"
-                },
-                {
-                  "type": "table",
-                  "variant": "federal guidance bands, tabular figures",
-                  "source": "where-your-number-sits",
-                  "mobilePresentation": "cards"
-                }
-              ]
-            },
-            {
-              "type": "aside",
-              "span": 4,
-              "sticky": true,
-              "children": [
-                {
-                  "type": "actions",
-                  "variant": "one ochre action to the bench on /",
-                  "source": "see-your-own-number"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "faq",
-          "variant": "definition list"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/about/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "short trust head with the owner line as the lede"
-        },
-        {
-          "type": "prose",
-          "variant": "reading measure, the three steps of a result",
-          "source": "how-a-result-is-made"
-        },
-        {
-          "type": "cards",
-          "variant": "plain boundary blocks, no icons",
-          "source": "what-it-does-not-do"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "prose",
-              "variant": "one paragraph with the contact link inside the sentence that",
-              "source": "who-runs-it",
-              "span": 7
-            },
-            {
-              "type": "media",
-              "variant": "the desk where the site is run, tall crop",
-              "source": "who-runs-it",
-              "span": 5
-            }
-          ]
-        },
-        {
-          "type": "actions",
-          "variant": "one ochre action back to the bench",
-          "source": "try-the-calculator"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "the way to reach the owner named in the head, form visible b"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "form",
-              "variant": "one white message card: name, email, message, one ochre send",
-              "span": 7,
-              "capability": "contact-message",
-              "children": [
-                {
-                  "type": "input",
-                  "label": "Your name",
-                  "name": "name",
-                  "required": true
-                },
-                {
-                  "type": "input",
-                  "label": "Email address",
-                  "name": "email",
-                  "required": true,
-                  "inputType": "email"
-                },
-                {
-                  "type": "textarea",
-                  "label": "Your message",
-                  "name": "message",
-                  "required": true
-                }
-              ]
-            },
-            {
-              "type": "aside",
-              "span": 5,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "four message kinds with what to include under each",
-                  "source": "what-to-write-about"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "source": "what-to-expect-back"
-        },
-        {
-          "type": "prose",
-          "source": "what-we-cant-help-with"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "legal head, plain display line"
-        },
-        {
-          "type": "prose",
-          "source": "the-numbers-you-enter"
-        },
-        {
-          "type": "prose",
-          "source": "messages-you-send"
-        },
-        {
-          "type": "prose",
-          "source": "what-the-site-holds"
-        },
-        {
-          "type": "prose",
-          "source": "links-and-changes"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "legal head, plain display line"
-        },
-        {
-          "type": "prose",
-          "source": "using-the-tool"
-        },
-        {
-          "type": "prose",
-          "source": "estimates-not-advice"
-        },
-        {
-          "type": "prose",
-          "source": "no-warranties"
-        },
-        {
-          "type": "prose",
-          "source": "independence"
-        },
-        {
-          "type": "prose",
-          "source": "changes-and-contact"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -837,895 +425,1319 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "the money question answered in the headline: ink display lin"
+          },
+          {
+            "type": "cards",
+            "variant": "three included-what-you-get blocks: the full calculator, no",
+            "source": "plans",
+            "emphasis": "lead"
+          },
+          {
+            "type": "table",
+            "variant": "dated comparison rows, tabular figures, source line under th",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "faq",
+            "variant": "definition list, questions bold",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/methodology/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "article head: display title, one lede, one action to the ben"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "stack",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "three numbered lines, each ending in its figure",
+                    "source": "how-the-estimate-is-built"
+                  },
+                  {
+                    "type": "table",
+                    "variant": "the two equations printed as sums, tabular figures",
+                    "source": "the-equations",
+                    "mobilePresentation": "cards"
+                  },
+                  {
+                    "type": "cards",
+                    "variant": "two plain blocks: without a body-fat number, with one",
+                    "source": "choosing-a-formula"
+                  },
+                  {
+                    "type": "table",
+                    "variant": "factor rows, tabular figures",
+                    "source": "activity-factors",
+                    "mobilePresentation": "cards"
+                  },
+                  {
+                    "type": "prose",
+                    "source": "turning-tdee-into-a-target"
+                  },
+                  {
+                    "type": "table",
+                    "variant": "federal guidance bands, tabular figures",
+                    "source": "where-your-number-sits",
+                    "mobilePresentation": "cards"
+                  }
+                ]
+              },
+              {
+                "type": "aside",
+                "span": 4,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "actions",
+                    "variant": "one ochre action to the bench on /",
+                    "source": "see-your-own-number"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "definition list"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "short trust head with the owner line as the lede"
+          },
+          {
+            "type": "prose",
+            "variant": "reading measure, the three steps of a result",
+            "source": "how-a-result-is-made"
+          },
+          {
+            "type": "cards",
+            "variant": "plain boundary blocks, no icons",
+            "source": "what-it-does-not-do"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "variant": "one paragraph with the contact link inside the sentence that",
+                "source": "who-runs-it",
+                "span": 7
+              },
+              {
+                "type": "media",
+                "variant": "the desk where the site is run, tall crop",
+                "source": "who-runs-it",
+                "span": 5
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "one ochre action back to the bench",
+            "source": "try-the-calculator"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "the way to reach the owner named in the head, form visible b"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "form",
+                "variant": "one white message card: name, email, message, one ochre send",
+                "span": 7,
+                "capability": "contact-message",
+                "children": [
+                  {
+                    "type": "input",
+                    "label": "Your name",
+                    "name": "name",
+                    "required": true
+                  },
+                  {
+                    "type": "input",
+                    "label": "Email address",
+                    "name": "email",
+                    "required": true,
+                    "inputType": "email"
+                  },
+                  {
+                    "type": "textarea",
+                    "label": "Your message",
+                    "name": "message",
+                    "required": true
+                  }
+                ]
+              },
+              {
+                "type": "aside",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "four message kinds with what to include under each",
+                    "source": "what-to-write-about"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "what-to-expect-back"
+          },
+          {
+            "type": "prose",
+            "source": "what-we-cant-help-with"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "legal head, plain display line"
+          },
+          {
+            "type": "prose",
+            "source": "the-numbers-you-enter"
+          },
+          {
+            "type": "prose",
+            "source": "messages-you-send"
+          },
+          {
+            "type": "prose",
+            "source": "what-the-site-holds"
+          },
+          {
+            "type": "prose",
+            "source": "links-and-changes"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "legal head, plain display line"
+          },
+          {
+            "type": "prose",
+            "source": "using-the-tool"
+          },
+          {
+            "type": "prose",
+            "source": "estimates-not-advice"
+          },
+          {
+            "type": "prose",
+            "source": "no-warranties"
+          },
+          {
+            "type": "prose",
+            "source": "independence"
+          },
+          {
+            "type": "prose",
+            "source": "changes-and-contact"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "ink headline at display size on the ochre field; the section",
+                    "emphasis": "lead",
+                    "motion": "none"
+                  },
+                  {
+                    "type": "media",
+                    "variant": "tall daylight crop of the scale, natural colour kept warm"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "tool",
+                    "variant": "white bench card: the section heading, then operands in a tw",
+                    "source": "calculator",
+                    "emphasis": "lead",
+                    "capability": "tdee-calculator",
+                    "motion": "the answer figures settle 150ms on arrival, reduced-motion s"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "variant": "reading measure with the three shares of the day's burn as q",
+                "source": "what-tdee",
+                "span": 7
+              },
+              {
+                "type": "cards",
+                "variant": "two equation cards printed as sums, no icons",
+                "source": "formulas",
+                "span": 5
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "variant": "five factor rows, tabular figures, the chosen row ochre-stri",
+            "source": "activity-levels",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "cards",
+                "variant": "three goal rows showing the fixed gaps −500 / 0 / +500 as fi",
+                "source": "goals",
+                "span": 6
+              },
+              {
+                "type": "steps",
+                "variant": "three numbered lines of the sample sum, each line ending in",
+                "source": "worked-example",
+                "span": 6
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "variant": "five plain paragraphs, metadata lines in the muted ink",
+                "source": "limits",
+                "span": 7
+              },
+              {
+                "type": "media",
+                "variant": "feet on the scale, tall crop beside the text",
+                "source": "limits",
+                "span": 5
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "one underlined action back to the bench, words taken from th",
+            "source": "next-step"
+          },
+          {
+            "type": "faq",
+            "variant": "definition list, questions bold, answers one paragraph each"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "tdee-calculator",
-    "title": "TDEE Calculator",
-    "jtbd": "From age, sex, height, weight and an activity factor, compute resting calories with Mifflin-St Jeor (10 x weight_kg + 6.25 x height_cm - 5 x age, then +5 for men or -161 for women) and, when a body-fat percentage is entered, with Katch-McAr",
-    "inputs": [
-      {
-        "id": "units",
-        "kind": "select",
-        "label": "Units",
-        "required": true,
-        "options": [
-          {
-            "value": "imperial",
-            "label": "Imperial - lb, ft in"
+    {
+      "id": "tdee-calculator",
+      "title": "TDEE Calculator",
+      "jtbd": "From age, sex, height, weight and an activity factor, compute resting calories with Mifflin-St Jeor (10 x weight_kg + 6.25 x height_cm - 5 x age, then +5 for men or -161 for women) and, when a body-fat percentage is entered, with Katch-McAr",
+      "inputs": [
+        {
+          "id": "units",
+          "kind": "select",
+          "label": "Units",
+          "required": true,
+          "options": [
+            {
+              "value": "imperial",
+              "label": "Imperial - lb, ft in"
+            },
+            {
+              "value": "metric",
+              "label": "Metric - kg, cm"
+            }
+          ]
+        },
+        {
+          "id": "sex",
+          "kind": "select",
+          "label": "Sex",
+          "required": true,
+          "options": [
+            {
+              "value": "male",
+              "label": "Male"
+            },
+            {
+              "value": "female",
+              "label": "Female"
+            }
+          ]
+        },
+        {
+          "id": "age",
+          "kind": "number",
+          "label": "Age (years)",
+          "required": true
+        },
+        {
+          "id": "weight",
+          "kind": "number",
+          "label": "Weight",
+          "required": true
+        },
+        {
+          "id": "height-feet",
+          "kind": "number",
+          "label": "Height (feet)"
+        },
+        {
+          "id": "height-inches",
+          "kind": "number",
+          "label": "Height (inches)"
+        },
+        {
+          "id": "height-cm",
+          "kind": "number",
+          "label": "Height (cm)"
+        },
+        {
+          "id": "body-fat",
+          "kind": "number",
+          "label": "Body fat % (optional)"
+        },
+        {
+          "id": "activity",
+          "kind": "select",
+          "label": "Activity level",
+          "required": true,
+          "options": [
+            {
+              "value": "1.2",
+              "label": "Sedentary x1.2 - desk work, little structured exercise"
+            },
+            {
+              "value": "1.375",
+              "label": "Lightly active x1.375 - light activity 1 to 3 days a week"
+            },
+            {
+              "value": "1.55",
+              "label": "Moderate x1.55 - training 3 to 5 days a week"
+            },
+            {
+              "value": "1.725",
+              "label": "Very active x1.725 - hard training 6 to 7 days a week"
+            },
+            {
+              "value": "1.9",
+              "label": "Athlete x1.9 - two-a-day training or physical labor"
+            }
+          ]
+        },
+        {
+          "id": "goal",
+          "kind": "select",
+          "label": "Goal",
+          "required": true,
+          "options": [
+            {
+              "value": "lose",
+              "label": "Lose weight - 500 kcal under maintenance"
+            },
+            {
+              "value": "hold",
+              "label": "Hold weight - eat the maintenance figure"
+            },
+            {
+              "value": "add",
+              "label": "Add weight - about 500 kcal over maintenance"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "Your daily calories",
+        "description": "One dominant maintenance figure with resting BMR beside it, the weekly total, the three goal targets with the selected goal marked, macro grams in protein / carbohydrate / fat for the selected goal, t"
+      },
+      "acceptance": [
+        {
+          "id": "sample-a-imperial",
+          "given": {
+            "units": "imperial",
+            "sex": "male",
+            "age": "30",
+            "weight": "180",
+            "height-feet": "5",
+            "height-inches": "10",
+            "activity": "1.375",
+            "goal": "hold"
           },
-          {
-            "value": "metric",
-            "label": "Metric - kg, cm"
-          }
-        ]
-      },
-      {
-        "id": "sex",
-        "kind": "select",
-        "label": "Sex",
-        "required": true,
-        "options": [
-          {
-            "value": "male",
-            "label": "Male"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "2,451"
+            },
+            {
+              "kind": "contains",
+              "value": "1,783"
+            },
+            {
+              "kind": "contains",
+              "value": "1,951"
+            },
+            {
+              "kind": "contains",
+              "value": "2,951"
+            },
+            {
+              "kind": "contains",
+              "value": "17,159"
+            },
+            {
+              "kind": "contains",
+              "value": "184"
+            }
+          ]
+        },
+        {
+          "id": "worked-example-metric",
+          "given": {
+            "units": "metric",
+            "sex": "male",
+            "age": "30",
+            "weight": "80",
+            "height-cm": "180",
+            "activity": "1.55",
+            "goal": "hold"
           },
-          {
-            "value": "female",
-            "label": "Female"
-          }
-        ]
-      },
-      {
-        "id": "age",
-        "kind": "number",
-        "label": "Age (years)",
-        "required": true
-      },
-      {
-        "id": "weight",
-        "kind": "number",
-        "label": "Weight",
-        "required": true
-      },
-      {
-        "id": "height-feet",
-        "kind": "number",
-        "label": "Height (feet)"
-      },
-      {
-        "id": "height-inches",
-        "kind": "number",
-        "label": "Height (inches)"
-      },
-      {
-        "id": "height-cm",
-        "kind": "number",
-        "label": "Height (cm)"
-      },
-      {
-        "id": "body-fat",
-        "kind": "number",
-        "label": "Body fat % (optional)"
-      },
-      {
-        "id": "activity",
-        "kind": "select",
-        "label": "Activity level",
-        "required": true,
-        "options": [
-          {
-            "value": "1.2",
-            "label": "Sedentary x1.2 - desk work, little structured exercise"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "1,780"
+            },
+            {
+              "kind": "contains",
+              "value": "2,759"
+            },
+            {
+              "kind": "contains",
+              "value": "207"
+            },
+            {
+              "kind": "contains",
+              "value": "276"
+            },
+            {
+              "kind": "contains",
+              "value": "92"
+            }
+          ]
+        },
+        {
+          "id": "katch-mcardle-switch",
+          "given": {
+            "units": "metric",
+            "sex": "male",
+            "age": "30",
+            "weight": "80",
+            "height-cm": "180",
+            "body-fat": "20",
+            "activity": "1.2",
+            "goal": "hold"
           },
-          {
-            "value": "1.375",
-            "label": "Lightly active x1.375 - light activity 1 to 3 days a week"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Katch-McArdle"
+            },
+            {
+              "kind": "contains",
+              "value": "1,752"
+            },
+            {
+              "kind": "contains",
+              "value": "2,103"
+            },
+            {
+              "kind": "contains",
+              "value": "64"
+            }
+          ]
+        },
+        {
+          "id": "low-target-warning",
+          "given": {
+            "units": "imperial",
+            "sex": "female",
+            "age": "30",
+            "weight": "130",
+            "height-feet": "5",
+            "height-inches": "4",
+            "activity": "1.2",
+            "goal": "lose"
           },
-          {
-            "value": "1.55",
-            "label": "Moderate x1.55 - training 3 to 5 days a week"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "1,554"
+            },
+            {
+              "kind": "contains",
+              "value": "1,054"
+            },
+            {
+              "kind": "contains",
+              "value": "doctor"
+            }
+          ]
+        },
+        {
+          "id": "empty-submit",
+          "given": {
+            "units": "imperial",
+            "sex": "male",
+            "age": "",
+            "weight": "",
+            "height-feet": "",
+            "height-inches": "",
+            "activity": "1.375",
+            "goal": "hold"
           },
-          {
-            "value": "1.725",
-            "label": "Very active x1.725 - hard training 6 to 7 days a week"
-          },
-          {
-            "value": "1.9",
-            "label": "Athlete x1.9 - two-a-day training or physical labor"
-          }
-        ]
-      },
-      {
-        "id": "goal",
-        "kind": "select",
-        "label": "Goal",
-        "required": true,
-        "options": [
-          {
-            "value": "lose",
-            "label": "Lose weight - 500 kcal under maintenance"
-          },
-          {
-            "value": "hold",
-            "label": "Hold weight - eat the maintenance figure"
-          },
-          {
-            "value": "add",
-            "label": "Add weight - about 500 kcal over maintenance"
-          }
-        ]
-      }
-    ],
-    "output": {
-      "label": "Your daily calories",
-      "description": "One dominant maintenance figure with resting BMR beside it, the weekly total, the three goal targets with the selected goal marked, macro grams in protein / carbohydrate / fat for the selected goal, t"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Please fill out the form correctly"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Every number stays on the visitor's device: the sum runs in the page, nothing is sent to a server, nothing is written into the URL or stored."
     },
-    "acceptance": [
-      {
-        "id": "sample-a-imperial",
-        "given": {
-          "units": "imperial",
-          "sex": "male",
-          "age": "30",
-          "weight": "180",
-          "height-feet": "5",
-          "height-inches": "10",
-          "activity": "1.375",
-          "goal": "hold"
+    {
+      "id": "contact-message",
+      "title": "Message the owner",
+      "jtbd": "Send the visitor's name, email address and message to the site owner's inbox and show a status line under the form saying whether the message was sent.",
+      "inputs": [
+        {
+          "id": "name",
+          "kind": "text",
+          "label": "Your name",
+          "required": true
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "2,451"
-          },
-          {
-            "kind": "contains",
-            "value": "1,783"
-          },
-          {
-            "kind": "contains",
-            "value": "1,951"
-          },
-          {
-            "kind": "contains",
-            "value": "2,951"
-          },
-          {
-            "kind": "contains",
-            "value": "17,159"
-          },
-          {
-            "kind": "contains",
-            "value": "184"
-          }
-        ]
+        {
+          "id": "email",
+          "kind": "text",
+          "label": "Email address",
+          "required": true
+        },
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "Your message",
+          "placeholder": "What you were doing, what you expected, and the numbers you entered.",
+          "required": true,
+          "multiline": true
+        }
+      ],
+      "output": {
+        "label": "Status line",
+        "description": "One line under the form: the message was sent, or what is still missing."
       },
-      {
-        "id": "worked-example-metric",
-        "given": {
-          "units": "metric",
-          "sex": "male",
-          "age": "30",
-          "weight": "80",
-          "height-cm": "180",
-          "activity": "1.55",
-          "goal": "hold"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "1,780"
+      "acceptance": [
+        {
+          "id": "message-sent",
+          "given": {
+            "name": "Dana Reyes",
+            "email": "dana@example.com",
+            "message": "The result for 30, male, 5 ft 10 in, 180 lb, lightly active shows 2,451 a day - is that right?"
           },
-          {
-            "kind": "contains",
-            "value": "2,759"
-          },
-          {
-            "kind": "contains",
-            "value": "207"
-          },
-          {
-            "kind": "contains",
-            "value": "276"
-          },
-          {
-            "kind": "contains",
-            "value": "92"
-          }
-        ]
-      },
-      {
-        "id": "katch-mcardle-switch",
-        "given": {
-          "units": "metric",
-          "sex": "male",
-          "age": "30",
-          "weight": "80",
-          "height-cm": "180",
-          "body-fat": "20",
-          "activity": "1.2",
-          "goal": "hold"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Katch-McArdle"
-          },
-          {
-            "kind": "contains",
-            "value": "1,752"
-          },
-          {
-            "kind": "contains",
-            "value": "2,103"
-          },
-          {
-            "kind": "contains",
-            "value": "64"
-          }
-        ]
-      },
-      {
-        "id": "low-target-warning",
-        "given": {
-          "units": "imperial",
-          "sex": "female",
-          "age": "30",
-          "weight": "130",
-          "height-feet": "5",
-          "height-inches": "4",
-          "activity": "1.2",
-          "goal": "lose"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "1,554"
-          },
-          {
-            "kind": "contains",
-            "value": "1,054"
-          },
-          {
-            "kind": "contains",
-            "value": "doctor"
-          }
-        ]
-      },
-      {
-        "id": "empty-submit",
-        "given": {
-          "units": "imperial",
-          "sex": "male",
-          "age": "",
-          "weight": "",
-          "height-feet": "",
-          "height-inches": "",
-          "activity": "1.375",
-          "goal": "hold"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Please fill out the form correctly"
-          }
-        ],
-        "expectedState": "error"
-      }
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "sent"
+            }
+          ]
+        }
+      ],
+      "execution": "server",
+      "privacy": "upload-ephemeral",
+      "privacyNote": "The message and the address you leave go to the owner's inbox and nowhere else; the site keeps no copy beyond the mail itself."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "formula"
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Every number stays on the visitor's device: the sum runs in the page, nothing is sent to a server, nothing is written into the URL or stored."
+    "requiresAuth": false,
+    "requiresBilling": false
   },
-  {
-    "id": "contact-message",
-    "title": "Message the owner",
-    "jtbd": "Send the visitor's name, email address and message to the site owner's inbox and show a status line under the form saying whether the message was sent.",
-    "inputs": [
-      {
-        "id": "name",
-        "kind": "text",
-        "label": "Your name",
-        "required": true
-      },
-      {
-        "id": "email",
-        "kind": "text",
-        "label": "Email address",
-        "required": true
-      },
-      {
-        "id": "message",
-        "kind": "text",
-        "label": "Your message",
-        "placeholder": "What you were doing, what you expected, and the numbers you entered.",
-        "required": true,
-        "multiline": true
-      }
-    ],
-    "output": {
-      "label": "Status line",
-      "description": "One line under the form: the message was sent, or what is still missing."
-    },
-    "acceptance": [
-      {
-        "id": "message-sent",
-        "given": {
-          "name": "Dana Reyes",
-          "email": "dana@example.com",
-          "message": "The result for 30, male, 5 ft 10 in, 180 lb, lightly active shows 2,451 a day - is that right?"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "sent"
-          }
-        ]
-      }
-    ],
-    "execution": "server",
-    "privacy": "upload-ephemeral",
-    "privacyNote": "The message and the address you leave go to the owner's inbox and nowhere else; the site keeps no copy beyond the mail itself."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["formula"],"requiresAuth":false,"requiresBilling":false},
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "012b42fc063377bd372ceaf2b3f232b7152e11156c3c8e8f32a628631868be65",
   "assetPlan": [
-  {
-    "path": "/images/kitchen-scale.png",
-    "subject": "A hand setting a cream bowl on an analog kitchen scale beside stacked plates on a white tile counter",
-    "purpose": "",
-    "alt": "A hand placing a cream bowl on an analog kitchen scale next to stacked plates on a white tile counter",
-    "source": "https://images.pexels.com/photos/7299855/pexels-photo-7299855.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/a-person-weighing-the-ingredients-on-the-bowl-7299855/",
-    "license": "pexels-license",
-    "attribution": "Ksenia Chernaya via Pexels",
-    "kind": "decorative",
-    "role": "hero-subject",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "A tall daylight crop bleeding to the ochre field's left edge, natural warmth kept, no border, one 4px corner radius matching the bench card",
-    "shape": "tall 3:4 crop, 4px corners",
-    "caption": "Every calorie number starts as something weighed: a bowl on the scale before the day is planned."
-  },
-  {
-    "path": "/images/note-hand.png",
-    "subject": "Overhead view of hands writing with a white pen in an open notebook on a white desk",
-    "purpose": "",
-    "alt": "Overhead view of hands writing with a white pen in an open notebook on a white desk",
-    "source": "https://images.pexels.com/photos/5185173/pexels-photo-5185173.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/person-writing-on-a-white-notebook-5185173/",
-    "license": "pexels-license",
-    "attribution": "cottonbro studio via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "worked-example",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Set beside the three worked lines at the section's right, quiet white-on-white so the numbers stay the loudest thing",
-    "shape": "tall 3:4 crop",
-    "caption": "Working a sum by hand: the same three steps the result panel prints with your own numbers."
-  },
-  {
-    "path": "/images/feet-scale.png",
-    "subject": "A person standing barefoot on a bathroom scale in a bright studio",
-    "purpose": "",
-    "alt": "A woman checking her weight on a scale in a bright studio, barefoot",
-    "source": "https://images.pexels.com/photos/6975468/pexels-photo-6975468.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/woman-checking-weight-on-scales-in-studio-6975468/",
-    "license": "pexels-license",
-    "attribution": "SHVETS production via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "limits",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "A tall crop beside the limits text, feet and scale low in frame, kept in the same daylight grade as the hero",
-    "shape": "tall 3:4 crop",
-    "caption": "The scale answers in two weeks what a formula guesses today."
-  },
-  {
-    "path": "/images/tape-door.png",
-    "subject": "A worker measuring a window frame with a steel ruler",
-    "purpose": "",
-    "alt": "A worker measuring a window frame with a steel ruler, hands close up",
-    "source": "https://images.pexels.com/photos/5691534/pexels-photo-5691534.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/crop-worker-measuring-window-frame-with-ruler-5691534/",
-    "license": "pexels-license",
-    "attribution": "Ksenia Chernaya via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "activity-levels",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "A tall crop at the table's side, hands and ruler sharp, set to read as evidence for the x1.9 row rather than decoration",
-    "shape": "tall 3:4 crop",
-    "caption": "Physical work is one of the five weeks the factors describe."
-  },
-  {
-    "path": "/images/desk-day.png",
-    "subject": "Sticky notes and office supplies arranged on a desk in daylight",
-    "purpose": "",
-    "alt": "Sticky notes and office supplies arranged on a desk in daylight",
-    "source": "https://images.pexels.com/photos/5882647/pexels-photo-5882647.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/sticky-notes-and-office-supplies-on-the-desk-5882647/",
-    "license": "pexels-license",
-    "attribution": "kaboompics via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/about/",
-    "sectionId": "who-runs-it",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Beside the who-runs-it paragraph at a tall crop, daylight kept warm, no border beyond the shared 4px radius",
-    "shape": "tall 3:4 crop"
-  },
-  {
-    "path": "/images/nutrition-label.png",
-    "subject": "The nutrition facts panel on a food package, photographed close",
-    "purpose": "",
-    "alt": "The nutrition facts panel on a food package photographed close",
-    "source": "https://images.pexels.com/photos/14433552/pexels-photo-14433552.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/a-gummies-supplement-in-plastic-bottle-14433552/",
-    "license": "pexels-license",
-    "attribution": "Supplements On Demand via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/methodology/",
-    "sectionId": "turning-tdee-into-a-target",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Set beside the macro paragraph as an editorial figure with its caption, cropped square on the label panel",
-    "shape": "square crop",
-    "caption": "Protein and carbohydrate carry 4 calories a gram and fat 9 — the values US food labels print."
-  },
-  {
-    "path": "/images/message-phone.png",
-    "subject": "A person typing a message on a smartphone at a table",
-    "purpose": "",
-    "alt": "A person typing a message on a smartphone at a table",
-    "source": "https://images.pexels.com/photos/40382716/pexels-photo-40382716.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/person-texting-on-smartphone-in-indoor-setting-40382716/",
-    "license": "pexels-license",
-    "attribution": "chidera faustina okeke via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/contact/",
-    "sectionId": "what-to-write-about",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Beside the four message kinds at a tall crop, warm daylight, one quiet caption-free figure",
-    "shape": "tall 3:4 crop"
-  },
-  {
-    "path": "/images/receipt-close.png",
-    "subject": "A paper receipt curled on a table, prices printed in rows",
-    "purpose": "",
-    "alt": "A paper receipt curled on a table with prices printed in rows",
-    "source": "https://images.pexels.com/photos/5242813/pexels-photo-5242813.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/people-in-twinning-outfit-holding-receipts-5242813/",
-    "license": "pexels-license",
-    "attribution": "Anna Tarazevich via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/pricing/",
-    "sectionId": "comparison",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Beside the comparison table as a small editorial figure, cropped on the printed rows, kept quiet under the table",
-    "shape": "tall 3:4 crop",
-    "caption": "A price is only comparable beside the date it was read on."
-  },
-  {
-    "path": "/images/entities/activity-sedentary.svg",
-    "subject": "Sedentary",
-    "purpose": "",
-    "alt": "Sedentary",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "activity-sedentary",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/activity-light.svg",
-    "subject": "Lightly active",
-    "purpose": "",
-    "alt": "Lightly active",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "activity-light",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/activity-moderate.svg",
-    "subject": "Moderate",
-    "purpose": "",
-    "alt": "Moderate",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "activity-moderate",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/activity-very.svg",
-    "subject": "Very active",
-    "purpose": "",
-    "alt": "Very active",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "activity-very",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/activity-athlete.svg",
-    "subject": "Athlete",
-    "purpose": "",
-    "alt": "Athlete",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "activity-athlete",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/competitor-tdeecalculator-org.svg",
-    "subject": "tdeecalculator.org",
-    "purpose": "",
-    "alt": "tdeecalculator.org",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "competitor-tdeecalculator-org",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/competitor-calculator-net.svg",
-    "subject": "calculator.net",
-    "purpose": "",
-    "alt": "calculator.net",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "competitor-calculator-net",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/competitor-macrofactor.svg",
-    "subject": "MacroFactor",
-    "purpose": "",
-    "alt": "MacroFactor",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "competitor-macrofactor",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/eq-mifflin-st-jeor-1990.svg",
-    "subject": "Mifflin-St Jeor, 1990",
-    "purpose": "",
-    "alt": "Mifflin-St Jeor, 1990",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "eq-mifflin-st-jeor-1990",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/eq-katch-mcardle-lean-mass.svg",
-    "subject": "Katch-McArdle, lean body mass",
-    "purpose": "",
-    "alt": "Katch-McArdle, lean body mass",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "eq-katch-mcardle-lean-mass",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/activity-factor-1-2.svg",
-    "subject": "1.2",
-    "purpose": "",
-    "alt": "1.2",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "activity-factor-1-2",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/activity-factor-1-375.svg",
-    "subject": "1.375",
-    "purpose": "",
-    "alt": "1.375",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "activity-factor-1-375",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/activity-factor-1-55.svg",
-    "subject": "1.55",
-    "purpose": "",
-    "alt": "1.55",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "activity-factor-1-55",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/activity-factor-1-725.svg",
-    "subject": "1.725",
-    "purpose": "",
-    "alt": "1.725",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "activity-factor-1-725",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/activity-factor-1-9.svg",
-    "subject": "1.9",
-    "purpose": "",
-    "alt": "1.9",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "activity-factor-1-9",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/dga-women-19-30.svg",
-    "subject": "Women 19 to 30",
-    "purpose": "",
-    "alt": "Women 19 to 30",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "dga-women-19-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/dga-men-19-30.svg",
-    "subject": "Men 19 to 30",
-    "purpose": "",
-    "alt": "Men 19 to 30",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "dga-men-19-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/dga-women-31-59.svg",
-    "subject": "Women 31 to 59",
-    "purpose": "",
-    "alt": "Women 31 to 59",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "dga-women-31-59",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/kitchen-scale.png",
+      "subject": "A hand setting a cream bowl on an analog kitchen scale beside stacked plates on a white tile counter",
+      "purpose": "",
+      "alt": "A hand placing a cream bowl on an analog kitchen scale next to stacked plates on a white tile counter",
+      "source": "https://images.pexels.com/photos/7299855/pexels-photo-7299855.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-person-weighing-the-ingredients-on-the-bowl-7299855/",
+      "license": "pexels-license",
+      "attribution": "Ksenia Chernaya via Pexels",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "A tall daylight crop bleeding to the ochre field's left edge, natural warmth kept, no border, one 4px corner radius matching the bench card",
+      "shape": "tall 3:4 crop, 4px corners",
+      "caption": "Every calorie number starts as something weighed: a bowl on the scale before the day is planned."
+    },
+    {
+      "path": "/images/note-hand.png",
+      "subject": "Overhead view of hands writing with a white pen in an open notebook on a white desk",
+      "purpose": "",
+      "alt": "Overhead view of hands writing with a white pen in an open notebook on a white desk",
+      "source": "https://images.pexels.com/photos/5185173/pexels-photo-5185173.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/person-writing-on-a-white-notebook-5185173/",
+      "license": "pexels-license",
+      "attribution": "cottonbro studio via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "worked-example",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set beside the three worked lines at the section's right, quiet white-on-white so the numbers stay the loudest thing",
+      "shape": "tall 3:4 crop",
+      "caption": "Working a sum by hand: the same three steps the result panel prints with your own numbers."
+    },
+    {
+      "path": "/images/feet-scale.png",
+      "subject": "A person standing barefoot on a bathroom scale in a bright studio",
+      "purpose": "",
+      "alt": "A woman checking her weight on a scale in a bright studio, barefoot",
+      "source": "https://images.pexels.com/photos/6975468/pexels-photo-6975468.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/woman-checking-weight-on-scales-in-studio-6975468/",
+      "license": "pexels-license",
+      "attribution": "SHVETS production via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "limits",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "A tall crop beside the limits text, feet and scale low in frame, kept in the same daylight grade as the hero",
+      "shape": "tall 3:4 crop",
+      "caption": "The scale answers in two weeks what a formula guesses today."
+    },
+    {
+      "path": "/images/tape-door.png",
+      "subject": "A worker measuring a window frame with a steel ruler",
+      "purpose": "",
+      "alt": "A worker measuring a window frame with a steel ruler, hands close up",
+      "source": "https://images.pexels.com/photos/5691534/pexels-photo-5691534.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/crop-worker-measuring-window-frame-with-ruler-5691534/",
+      "license": "pexels-license",
+      "attribution": "Ksenia Chernaya via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "activity-levels",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "A tall crop at the table's side, hands and ruler sharp, set to read as evidence for the x1.9 row rather than decoration",
+      "shape": "tall 3:4 crop",
+      "caption": "Physical work is one of the five weeks the factors describe."
+    },
+    {
+      "path": "/images/desk-day.png",
+      "subject": "Sticky notes and office supplies arranged on a desk in daylight",
+      "purpose": "",
+      "alt": "Sticky notes and office supplies arranged on a desk in daylight",
+      "source": "https://images.pexels.com/photos/5882647/pexels-photo-5882647.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/sticky-notes-and-office-supplies-on-the-desk-5882647/",
+      "license": "pexels-license",
+      "attribution": "kaboompics via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/about/",
+      "sectionId": "who-runs-it",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Beside the who-runs-it paragraph at a tall crop, daylight kept warm, no border beyond the shared 4px radius",
+      "shape": "tall 3:4 crop"
+    },
+    {
+      "path": "/images/nutrition-label.png",
+      "subject": "The nutrition facts panel on a food package, photographed close",
+      "purpose": "",
+      "alt": "The nutrition facts panel on a food package photographed close",
+      "source": "https://images.pexels.com/photos/14433552/pexels-photo-14433552.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-gummies-supplement-in-plastic-bottle-14433552/",
+      "license": "pexels-license",
+      "attribution": "Supplements On Demand via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/methodology/",
+      "sectionId": "turning-tdee-into-a-target",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set beside the macro paragraph as an editorial figure with its caption, cropped square on the label panel",
+      "shape": "square crop",
+      "caption": "Protein and carbohydrate carry 4 calories a gram and fat 9 — the values US food labels print."
+    },
+    {
+      "path": "/images/message-phone.png",
+      "subject": "A person typing a message on a smartphone at a table",
+      "purpose": "",
+      "alt": "A person typing a message on a smartphone at a table",
+      "source": "https://images.pexels.com/photos/40382716/pexels-photo-40382716.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/person-texting-on-smartphone-in-indoor-setting-40382716/",
+      "license": "pexels-license",
+      "attribution": "chidera faustina okeke via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/contact/",
+      "sectionId": "what-to-write-about",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Beside the four message kinds at a tall crop, warm daylight, one quiet caption-free figure",
+      "shape": "tall 3:4 crop"
+    },
+    {
+      "path": "/images/receipt-close.png",
+      "subject": "A paper receipt curled on a table, prices printed in rows",
+      "purpose": "",
+      "alt": "A paper receipt curled on a table with prices printed in rows",
+      "source": "https://images.pexels.com/photos/5242813/pexels-photo-5242813.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/people-in-twinning-outfit-holding-receipts-5242813/",
+      "license": "pexels-license",
+      "attribution": "Anna Tarazevich via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/pricing/",
+      "sectionId": "comparison",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Beside the comparison table as a small editorial figure, cropped on the printed rows, kept quiet under the table",
+      "shape": "tall 3:4 crop",
+      "caption": "A price is only comparable beside the date it was read on."
+    },
+    {
+      "path": "/images/entities/activity-sedentary.svg",
+      "subject": "Sedentary",
+      "purpose": "",
+      "alt": "Sedentary",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "activity-sedentary",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/activity-light.svg",
+      "subject": "Lightly active",
+      "purpose": "",
+      "alt": "Lightly active",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "activity-light",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/activity-moderate.svg",
+      "subject": "Moderate",
+      "purpose": "",
+      "alt": "Moderate",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "activity-moderate",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/activity-very.svg",
+      "subject": "Very active",
+      "purpose": "",
+      "alt": "Very active",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "activity-very",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/activity-athlete.svg",
+      "subject": "Athlete",
+      "purpose": "",
+      "alt": "Athlete",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "activity-athlete",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/competitor-tdeecalculator-org.svg",
+      "subject": "tdeecalculator.org",
+      "purpose": "",
+      "alt": "tdeecalculator.org",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "competitor-tdeecalculator-org",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/competitor-calculator-net.svg",
+      "subject": "calculator.net",
+      "purpose": "",
+      "alt": "calculator.net",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "competitor-calculator-net",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/competitor-macrofactor.svg",
+      "subject": "MacroFactor",
+      "purpose": "",
+      "alt": "MacroFactor",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "competitor-macrofactor",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/eq-mifflin-st-jeor-1990.svg",
+      "subject": "Mifflin-St Jeor, 1990",
+      "purpose": "",
+      "alt": "Mifflin-St Jeor, 1990",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "eq-mifflin-st-jeor-1990",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/eq-katch-mcardle-lean-mass.svg",
+      "subject": "Katch-McArdle, lean body mass",
+      "purpose": "",
+      "alt": "Katch-McArdle, lean body mass",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "eq-katch-mcardle-lean-mass",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/activity-factor-1-2.svg",
+      "subject": "1.2",
+      "purpose": "",
+      "alt": "1.2",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "activity-factor-1-2",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/activity-factor-1-375.svg",
+      "subject": "1.375",
+      "purpose": "",
+      "alt": "1.375",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "activity-factor-1-375",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/activity-factor-1-55.svg",
+      "subject": "1.55",
+      "purpose": "",
+      "alt": "1.55",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "activity-factor-1-55",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/activity-factor-1-725.svg",
+      "subject": "1.725",
+      "purpose": "",
+      "alt": "1.725",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "activity-factor-1-725",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/activity-factor-1-9.svg",
+      "subject": "1.9",
+      "purpose": "",
+      "alt": "1.9",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "activity-factor-1-9",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/dga-women-19-30.svg",
+      "subject": "Women 19 to 30",
+      "purpose": "",
+      "alt": "Women 19 to 30",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "dga-women-19-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/dga-men-19-30.svg",
+      "subject": "Men 19 to 30",
+      "purpose": "",
+      "alt": "Men 19 to 30",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "dga-men-19-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/dga-women-31-59.svg",
+      "subject": "Women 31 to 59",
+      "purpose": "",
+      "alt": "Women 31 to 59",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "dga-women-31-59",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root {\n  --background: #FFFFFF;\n  --surface: #F6F1E7;\n  --surface-deep: #E9DFC7;\n  --surface-press: #D8C89E;\n  --text: #191713;\n  --text-muted: #5C554A;\n  --accent: #B0800A;\n  --accent-hover: #8E6708;\n  --accent-press: #75540A;\n  --secondary: #2F5D50;\n  --heading: \"Zilla Slab\", Rockwell, Georgia, serif;\n  --font: \"Public Sans\", \"Helvetica Neue\", Arial, sans-serif;\n  --space-related: 8px;\n  --space-group: 16px;\n  --space-section: 28px;\n  --radius: 4px;\n}\nhtml { -webkit-text-size-adjust: 100%; }\nbody {\n  margin: 0;\n  background: var(--background);\n  color: var(--text);\n  font-family: var(--font);\n  font-size: 17px;\n  line-height: 1.75;\n}\nh1, h2, h3, .lede { text-wrap: balance; }\np, li, dd, dt, figcaption { text-wrap: pretty; }\nh1, h2, h3 {\n  font-family: var(--heading);\n  font-weight: 700;\n  letter-spacing: -0.01em;\n  line-height: 1.2;\n  margin: 0 0 var(--space-group);\n}\nh1, .t-display { font-size: 52px; }\nh2, .t-h2 { font-size: 26px; }\nh3, .t-sub, .target-line, dl.faq dt { font-family: var(--heading); font-size: 19px; }\n.t-body { font-size: 17px; }\n.t-small, .hint, caption, .foot-note, .chip small, .formula-note { font-size: 14px; }\n.t-figure, .answer {\n  font-family: var(--heading);\n  font-size: 56px;\n  font-weight: 700;\n  line-height: 1;\n  letter-spacing: -0.02em;\n}\ntable, .t-figure, .answer, .formula-line, .chip small, .answer-side { font-variant-numeric: tabular-nums; }\na { color: var(--secondary); text-underline-offset: 3px; }\na:hover { color: var(--accent-hover); }\n:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }\n.shell { max-width: 1200px; margin-inline: auto; padding-inline: clamp(16px, 4vw, 32px); min-width: 0; }\n.band { background: var(--accent); }\n\n \n.site-head { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 16px; padding-block: 12px; }\n.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }\n.brand svg { display: block; width: 32px; height: 32px; }\n.brand span { font-family: var(--heading); font-weight: 700; font-size: 19px; letter-spacing: -0.01em; }\n.site-nav { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-left: 24px; }\n.site-nav a {\n  color: var(--text); text-decoration: none; font-size: 17px; font-weight: 600;\n  display: inline-flex; align-items: center; min-height: 44px; padding-inline: 2px;\n}\n.site-nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }\n\n \n.hero-row {\n  display: grid;\n  grid-template-columns: 5fr 7fr;\n  grid-template-areas: \"title bench\" \"rest bench\";\n  gap: 14px 32px;\n  align-items: start;\n  padding-block: 16px 36px;\n}\n.hero-title { grid-area: title; min-width: 0; }\n.hero-rest { grid-area: rest; min-width: 0; }\n.bench-wrap { grid-area: bench; min-width: 0; }\n.hero-rest .opening { margin: 0 0 12px; max-width: 46ch; }\n.hero-links { display: flex; flex-wrap: wrap; gap: 8px 18px; font-weight: 600; margin: 0; }\n.hero-links a { color: var(--text); text-decoration: underline; display: inline-flex; align-items: center; min-height: 24px; }\n.hero-links a:hover { color: #3A2E12; }\n.hero-figure { margin: 16px 0 0; }\n.hero-figure img {\n  display: block; width: 100%; height: 240px; object-fit: cover;\n  object-position: 50% 62%; border-radius: var(--radius);\n}\n.hero-figure figcaption { font-size: 14px; color: #3A2E12; margin-top: 6px; }\n\n \n.bench { background: var(--background); border-radius: var(--radius); padding: 22px 24px 24px; }\n.bench h2 { font-family: var(--heading); font-size: 19px; margin-bottom: 12px; }\n.bench-lede { color: var(--text-muted); margin: 12px 0 0; max-width: 72ch; }\n.bench-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 20px; align-items: start; }\n.operands { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; min-width: 0; }\n.field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }\n.field.wide, .more-toggle, .more-body { grid-column: 1 / -1; }\n.field label, .legend { font-size: 14px; font-weight: 600; line-height: 1.4; }\n.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }\ninput[type=\"number\"], input[type=\"text\"], select {\n  font-family: var(--font); font-size: 17px; font-weight: 600; color: var(--text);\n  background: var(--background); border: 2px solid var(--text); border-radius: var(--radius);\n  padding: 8px 10px; min-height: 44px; width: 100%;\n}\n.select-wrap { position: relative; }\n.select-wrap select { appearance: none; -webkit-appearance: none; padding-right: 32px; }\n.select-wrap::after {\n  content: \"\"; position: absolute; right: 13px; top: 46%; width: 9px; height: 9px;\n  border-right: 2px solid var(--text); border-bottom: 2px solid var(--text);\n  transform: translateY(-50%) rotate(45deg); pointer-events: none;\n}\ninput:hover, select:hover { border-color: var(--accent-hover); }\ninput:focus-visible, select:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }\ninput:disabled, select:disabled { background: var(--surface); color: var(--text-muted); border-color: var(--text-muted); cursor: not-allowed; }\n\n.seg { display: flex; border: 2px solid var(--text); border-radius: var(--radius); overflow: hidden; }\n.seg button {\n  flex: 1; min-height: 44px; border: 0; background: var(--background); color: var(--text);\n  font-family: var(--font); font-size: 15px; font-weight: 600; cursor: pointer; padding: 8px 6px;\n}\n.seg button + button { border-left: 2px solid var(--text); }\n.seg button:hover:not([aria-pressed=\"true\"]):not(:disabled) { background: var(--surface-deep); }\n.seg button:active:not([aria-pressed=\"true\"]) { background: var(--surface-press); transform: translateY(2px); }\n.seg button[aria-pressed=\"true\"] { background: var(--text); color: #FFFFFF; }\n.seg button[aria-pressed=\"true\"]:active { background: #000000; }\n.seg button:disabled { background: var(--surface); color: var(--text-muted); cursor: not-allowed; }\n\n.more-toggle {\n  display: inline-flex; align-items: center; gap: 8px; background: none; border: 0;\n  min-height: 44px; padding: 6px 0; font-family: var(--font); font-size: 15px; font-weight: 600;\n  color: var(--secondary); text-decoration: underline; text-decoration-thickness: 2px;\n  text-underline-offset: 3px; cursor: pointer;\n}\n.more-toggle:hover { color: var(--accent-hover); }\n.more-toggle:active { color: var(--accent-press); text-decoration-thickness: 3px; }\n.more-body { display: none; background: var(--surface); border-radius: var(--radius); padding: 12px 14px; }\n.more-body[data-open=\"true\"] { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; }\n\n.btn-primary {\n  margin-top: 14px; width: 100%; min-height: 52px; border: 0; border-radius: var(--radius);\n  background: var(--accent); color: var(--text); font-family: var(--font); font-size: 18px;\n  font-weight: 700; cursor: pointer; padding: 12px 16px;\n  transition: background-color 150ms ease, color 150ms ease, transform 150ms ease;\n}\n.btn-primary:hover { background: var(--accent-hover); color: #FFFFFF; }\n.btn-primary:active { background: var(--accent-press); color: #FFFFFF; transform: translateY(2px); }\n.btn-primary[aria-disabled=\"true\"] { background: var(--surface-deep); color: var(--text-muted); cursor: not-allowed; }\n.btn-primary[aria-disabled=\"true\"]:hover, .btn-primary[aria-disabled=\"true\"]:active { background: var(--surface-deep); color: var(--text-muted); transform: none; }\n\n.btn-secondary {\n  display: inline-flex; align-items: center; justify-content: center; min-height: 44px;\n  border: 2px solid var(--text); border-radius: var(--radius); background: var(--background);\n  color: var(--text); font-family: var(--font); font-size: 15px; font-weight: 600;\n  padding: 10px 16px; cursor: pointer; text-decoration: none;\n  transition: background-color 150ms ease, color 150ms ease, transform 150ms ease;\n}\n.btn-secondary:hover { background: var(--text); color: #FFFFFF; }\n.btn-secondary:active { background: var(--accent-press); border-color: var(--accent-press); color: #FFFFFF; transform: translateY(2px); }\n.quiet-link {\n  font-size: 15px; font-weight: 600; color: var(--secondary); text-decoration: underline;\n  text-decoration-thickness: 2px; text-underline-offset: 3px; min-height: 24px;\n  display: inline-flex; align-items: center;\n}\n.quiet-link:hover { color: var(--accent-hover); text-decoration-thickness: 3px; }\n.quiet-link:active { color: var(--accent-press); }\n\n \n.well {\n  background: var(--surface); border-left: 6px solid var(--accent);\n  border-radius: var(--radius); padding: 16px 18px; min-width: 0;\n}\n.well-hint { color: var(--text-muted); margin: 0; }\n.formula-line {\n  font-family: var(--heading); font-size: 15px; font-weight: 600; line-height: 1.6; margin: 0 0 2px;\n}\n.formula-note { color: var(--text-muted); margin: 0 0 12px; }\n.answer-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }\n.answer-unit { font-size: 17px; font-weight: 600; color: var(--text-muted); }\n.answer-side { font-size: 15px; font-weight: 600; }\n.split-bar { display: flex; height: 14px; overflow: hidden; margin: 12px 0 6px; }\n.split-bar .rest { background: var(--accent); }\n.split-bar .move { background: var(--secondary); }\n.split-legend, .macro-legend {\n  display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; color: var(--text-muted); margin: 0 0 14px;\n}\n.split-legend b, .macro-legend b { color: var(--text); }\n.goal-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }\n.chip {\n  border: 2px solid var(--text); border-radius: var(--radius); background: var(--background);\n  color: var(--text); font-family: var(--font); font-size: 14px; font-weight: 600; cursor: pointer;\n  padding: 6px 10px; min-height: 44px; display: flex; flex-direction: column; gap: 2px; align-items: flex-start;\n  transition: background-color 150ms ease, color 150ms ease, transform 150ms ease;\n}\n.chip:hover { background: var(--surface-deep); }\n.chip:active { background: var(--surface-press); transform: translateY(2px); }\n.chip.is-on, .chip[aria-pressed=\"true\"] { background: var(--text); color: #FFFFFF; border-color: var(--text); }\n.chip.is-on small, .chip[aria-pressed=\"true\"] small { color: var(--surface-deep); }\n.chip.is-on:hover, .chip[aria-pressed=\"true\"]:hover { background: var(--accent-press); border-color: var(--accent-press); color: #FFFFFF; }\n.chip.is-on:active, .chip[aria-pressed=\"true\"]:active { background: var(--text); border-color: var(--text); }\n.target-line { font-weight: 700; margin: 2px 0 12px; }\n.macro-bar { display: flex; height: 12px; overflow: hidden; margin: 4px 0; }\n.macro-bar .p { background: var(--accent); }\n.macro-bar .c { background: var(--secondary); }\n.macro-bar .f { background: var(--text); }\n.well-actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 14px; }\n.alert {\n  margin: 12px 0 0; border-left: 6px solid var(--accent); background: var(--surface-deep);\n  padding: 10px 14px; font-size: 15px; font-weight: 600; border-radius: var(--radius);\n}\n\n \nmain > section { padding-block: var(--space-section); }\n.seam-tone { background: var(--surface); }\n.reading { max-width: 72ch; }\n.reading p { margin: 0 0 var(--space-group); }\n.split-7-5 { display: grid; grid-template-columns: 7fr 5fr; gap: 36px; align-items: start; }\n.split-6-6 { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: start; }\nul.plain { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-group); }\nul.plain p { margin: 0; color: var(--text-muted); }\nol.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-group); }\ntable { width: 100%; border-collapse: collapse; font-size: 17px; }\ncaption { text-align: left; font-size: 14px; color: var(--text-muted); padding-bottom: 8px; }\nth, td { text-align: left; padding: 10px 14px 10px 0; }\nthead th { font-size: 14px; font-weight: 700; border-bottom: 2px solid var(--text); }\ntbody tr:nth-child(odd) { background: var(--surface); }\ntbody tr.is-current td:first-child { box-shadow: inset 6px 0 0 var(--accent); }\nfigure.side { margin: 0; }\nfigure.side img { display: block; width: 100%; height: 320px; object-fit: cover; border-radius: var(--radius); }\nfigure.side figcaption { font-size: 14px; color: var(--text-muted); margin-top: 6px; }\ndl.faq { max-width: 72ch; display: grid; gap: var(--space-group); }\ndl.faq dt { font-weight: 700; }\ndl.faq dd { margin: 2px 0 0; color: var(--text-muted); }\n.closing { padding-block: 44px; }\n\n \n.site-foot { background: var(--text); color: #F2EDE3; padding-block: 28px; }\n.foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 24px; }\n.foot-grid h4 { font-family: var(--heading); font-size: 17px; margin: 0 0 8px; color: #FFFFFF; }\n.foot-grid ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }\n.foot-grid a { color: #EFE7D6; font-size: 15px; }\n.foot-grid a:hover { color: #FFFFFF; }\n.foot-note { color: #C9BFA9; margin: 18px 0 0; max-width: 80ch; }\n\n@media (max-width: 900px) {\n  .hero-row {\n    grid-template-columns: 1fr;\n    grid-template-areas: \"title\" \"bench\" \"rest\";\n    gap: 16px;\n    padding-block: 10px 24px;\n  }\n  .bench-grid { grid-template-columns: 1fr; }\n  .hero-figure img { height: 200px; }\n  .split-7-5, .split-6-6 { grid-template-columns: 1fr; gap: 24px; }\n  .foot-grid { grid-template-columns: 1fr 1fr; }\n}\n@media (max-width: 420px) {\n  .site-head { gap: 8px 12px; }\n  .site-nav { gap: 2px 12px; margin-left: 0; width: 100%; }\n  .site-nav a { font-size: 15px; }\n  .operands { grid-template-columns: 1fr; }\n  .pair { grid-template-columns: 1fr 1fr; }\n  .goal-row { display: grid; grid-template-columns: 1fr; }\n}\n@media (prefers-reduced-motion: reduce) {\n  * { transition: none !important; animation: none !important; }\n  .btn-primary:active, .btn-secondary:active, .chip:active { transform: none; }\n}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "tdee-calculator",
-    "contact-message"
+    "executableCapabilityIds": [
+      "tdee-calculator",
+      "contact-message"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;700&display=swap"],
   "ogImage": "/images/feet-scale.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "TDEE Calculator",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      },
-      {
-        "label": "Methodology",
-        "href": "/methodology/"
-      }
-    ]
-  },
-  {
-    "title": "Site",
-    "links": [
-      {
-        "label": "About",
-        "href": "/about/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      }
-    ]
-  }
-],
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "TDEE Calculator",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Methodology",
+          "href": "/methodology/"
+        }
+      ]
+    },
+    {
+      "title": "Site",
+      "links": [
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        }
+      ]
+    }
+  ],
   "footerNote": "TDEE Calculator is an independent site run by its owner and is not affiliated with tdeecalculator.net, calculator.net, tdee.co or MacroFactor. Every number is an estimate for adults, not medical advice."
 }
