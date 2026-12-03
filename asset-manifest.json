@@ -1,0 +1,32 @@
+{
+  "available": [
+    "/images/desk-day.png",
+    "/images/feet-scale.png",
+    "/images/kitchen-scale.png",
+    "/images/message-phone.png",
+    "/images/note-hand.png",
+    "/images/nutrition-label.png",
+    "/images/receipt-close.png",
+    "/images/tape-door.png",
+    "/images/vision-manifest.json",
+    "/images/entities/activity-sedentary.svg",
+    "/images/entities/activity-light.svg",
+    "/images/entities/activity-moderate.svg",
+    "/images/entities/activity-very.svg",
+    "/images/entities/activity-athlete.svg",
+    "/images/entities/competitor-tdeecalculator-org.svg",
+    "/images/entities/competitor-calculator-net.svg",
+    "/images/entities/competitor-macrofactor.svg",
+    "/images/entities/eq-mifflin-st-jeor-1990.svg",
+    "/images/entities/eq-katch-mcardle-lean-mass.svg",
+    "/images/entities/activity-factor-1-2.svg",
+    "/images/entities/activity-factor-1-375.svg",
+    "/images/entities/activity-factor-1-55.svg",
+    "/images/entities/activity-factor-1-725.svg",
+    "/images/entities/activity-factor-1-9.svg",
+    "/images/entities/dga-women-19-30.svg",
+    "/images/entities/dga-men-19-30.svg",
+    "/images/entities/dga-women-31-59.svg"
+  ],
+  "missing": []
+}

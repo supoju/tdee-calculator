@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-03T09:47:53.579Z",
+  "assets": {
+    "/images/desk-day.png": {
+      "path": "/images/desk-day.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#c9c9c7",
+        "#bab9b6",
+        "#adada9",
+        "#cbcfd1",
+        "#b1896b"
+      ],
+      "contentDescription": "A person seated at a white desk with a laptop, glass mug, metal ruler, and several yellow sticky notes with handwritten notes in daylight.",
+      "subjectTags": [
+        "desk",
+        "laptop",
+        "sticky notes",
+        "office",
+        "person",
+        "ruler"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T09:47:53.579Z",
+      "sourceEtag": "54a1920f1a5432e0fe713bc731fa7afe"
+    },
+    "/images/feet-scale.png": {
+      "path": "/images/feet-scale.png",
+      "width": 1880,
+      "height": 1255,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#ebebe9",
+        "#e6c9bd",
+        "#e8dbd7",
+        "#e6e2de",
+        "#dec2b8"
+      ],
+      "contentDescription": "Bare feet with red nail polish standing on a pink analog bathroom scale against a plain white background.",
+      "subjectTags": [
+        "feet",
+        "scale",
+        "bathroom scale",
+        "legs",
+        "weight",
+        "studio"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T09:47:53.579Z",
+      "sourceEtag": "37b63749d60b5406f6a533f299028644"
+    },
+    "/images/kitchen-scale.png": {
+      "path": "/images/kitchen-scale.png",
+      "width": 1880,
+      "height": 1254,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A hand places a cream bowl on an analog kitchen scale next to stacked plates, against a white tiled wall.",
+      "subjectTags": [
+        "kitchen scale",
+        "bowl",
+        "hand",
+        "plates",
+        "kitchen"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-01T15:32:37.712Z",
+      "sourceEtag": "e68ce799d1c05861636bf831574aae4c"
+    },
+    "/images/message-phone.png": {
+      "path": "/images/message-phone.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#dac9a7",
+        "#a3a6a6",
+        "#d2bf9a",
+        "#d5c29e",
+        "#b1a78d"
+      ],
+      "contentDescription": "Two hands holding a smartphone over a table, one thumb typing on the on-screen keyboard; the screen shows a message draft and a pen rests on the table.",
+      "subjectTags": [
+        "smartphone",
+        "hands",
+        "typing",
+        "messaging",
+        "table",
+        "screen"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 72,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T09:47:53.579Z",
+      "sourceEtag": "d492f0b205b3575e12dfa6a44fcc6a59"
+    },
+    "/images/note-hand.png": {
+      "path": "/images/note-hand.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Overhead view of dark-skinned hands writing with a white pen in a blank open notebook on a white surface.",
+      "subjectTags": [
+        "hands",
+        "writing",
+        "notebook",
+        "pen",
+        "overhead",
+        "note"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-01T15:32:37.712Z",
+      "sourceEtag": "27ca955151e3fc96b0e87f3b56c17fc3"
+    },
+    "/images/nutrition-label.png": {
+      "path": "/images/nutrition-label.png",
+      "width": 1040,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#dca49c",
+        "#d59e96",
+        "#e0a9a2",
+        "#f2ccc5",
+        "#ebbbb5"
+      ],
+      "contentDescription": "A clear plastic bottle with a black cap filled with orange gummy capsules, wrapped in a blank white label on a pink background.",
+      "subjectTags": [
+        "supplement bottle",
+        "gummies",
+        "label",
+        "pink background",
+        "product",
+        "capsules"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T09:47:53.579Z",
+      "sourceEtag": "a2040ccb2a4e7c0315897f87050fb8a2"
+    },
+    "/images/receipt-close.png": {
+      "path": "/images/receipt-close.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#181c1a",
+        "#363c35",
+        "#48443a",
+        "#252923",
+        "#2a261e"
+      ],
+      "contentDescription": "Close-up of hands holding small paper receipts with printed lines, a chain-strap bag and clothing blurred in the background.",
+      "subjectTags": [
+        "receipt",
+        "hands",
+        "paper",
+        "shopping",
+        "close-up",
+        "rings"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T09:47:53.579Z",
+      "sourceEtag": "e1a4eceb512191ae4e2443dbb87b1683"
+    },
+    "/images/tape-door.png": {
+      "path": "/images/tape-door.png",
+      "width": 1880,
+      "height": 1255,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#ccc7c6",
+        "#bcb7b4",
+        "#c2bdbc",
+        "#d1cdcc",
+        "#9b928a"
+      ],
+      "contentDescription": "Close-up of hands using a steel ruler to measure the bottom edge of a white painted window frame.",
+      "subjectTags": [
+        "measuring",
+        "ruler",
+        "window frame",
+        "hands",
+        "tools",
+        "construction"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "some",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T09:47:53.579Z",
+      "sourceEtag": "5d0b0db839ec5c0e7c75ca0e12a035df"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-03T09:47:53.579Z"
+  }
+}

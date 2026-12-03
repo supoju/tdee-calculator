@@ -1,0 +1,76 @@
+{
+  "title": "Contact TDEE Calculator: Send a Message",
+  "description": "Write to TDEE Calculator about a result that looks wrong, a feature you want, or a privacy question. The owner reads every message and replies by email.",
+  "h1": "Contact Us",
+  "heroText": "The message form on this page is how you reach the owner of TDEE Calculator. Each kind of message below lists what to include so it can be acted on; the [about page](/about/) covers what the site does and who runs it.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write-about",
+      "title": "What to write about",
+      "body": "Most messages are one of four kinds. The detail listed under each one is what turns a message into something that can be checked.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Send the numbers you entered and the result you expected. If you can, add the browser and device you used. The [methodology page](/methodology/) shows how the number is built."
+        },
+        {
+          "title": "A feature you want",
+          "body": "Describe the job you were trying to finish and what would have made it easier. Ideas are read even when they are not built."
+        },
+        {
+          "title": "A privacy or deletion question",
+          "body": "Ask what you would like checked or removed. The [privacy policy](/privacy/) explains what the site holds in the first place."
+        },
+        {
+          "title": "Something broken on the page",
+          "body": "Say what you were doing and what the page did instead. A plain description of the steps is enough."
+        }
+      ]
+    },
+    {
+      "id": "what-to-expect-back",
+      "title": "What to expect back",
+      "body": "The owner reads each message and replies to the address you leave in the form. Most messages get an answer within a few days."
+    },
+    {
+      "id": "what-we-cant-help-with",
+      "title": "What this site cannot help with",
+      "body": "Two kinds of request sit outside what this site can do.",
+      "items": [
+        {
+          "title": "Personal medical or diet advice",
+          "body": "The calculator estimates numbers; it cannot decide what is right for your body. For that, a doctor or registered dietitian is the right address."
+        },
+        {
+          "title": "Another product's account or billing",
+          "body": "Logins, downloads and charges for other sites are theirs to answer. This site can only help with TDEE Calculator."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://site.example/contact/#article",
+    "headline": "Contact Us",
+    "author": {
+      "@type": "Organization",
+      "name": "TDEE Calculator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "TDEE Calculator"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://site.example/contact/"
+    }
+  },
+  "hero": {
+    "src": "/images/note-hand.png",
+    "alt": "A person writing a note in a white notebook",
+    "credit": "cottonbro studio via Pexels",
+    "sourceUrl": "https://images.pexels.com/photos/5185173/pexels-photo-5185173.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+  }
+}
