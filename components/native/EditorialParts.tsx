@@ -3,7 +3,7 @@ import { Section } from "@/components/Layout";
 import type { PageSection } from "@/lib/content";
 
 export function Inline({text}: {text: string}) {
-  return text.split(/(\[[^\]]+\]\((?:https?:\/\/|\/|#)[^\s)]+\)|\*\*[^*]+\*\*|`[^`]+`)/).map((part, index) => {
+  return text.split(/(\[[^\]]+\]\((?:(?:https?:\/\/|\/|#)[^\s)]+|\/)\)|\*\*[^*]+\*\*|`[^`]+`)/).map((part, index) => {
     const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
     return <Fragment key={index}>{link ? <a href={link[2]}>{link[1]}</a> : part.startsWith('**') && part.endsWith('**') ? <strong>{part.slice(2,-2)}</strong> : part.startsWith('`') && part.endsWith('`') ? <span className="equation">{part.slice(1,-1)}</span> : part}</Fragment>;
   });
