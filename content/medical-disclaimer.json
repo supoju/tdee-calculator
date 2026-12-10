@@ -1,0 +1,103 @@
+{
+  "title": "Tdee Calculator: Medical Disclaimer",
+  "description": "Read the medical disclaimer before using a daily calorie estimate to make decisions about what to eat.",
+  "h1": "Medical Disclaimer",
+  "heroText": "This medical disclaimer explains when a calorie estimate can help you plan and when to seek individual advice. The calculator is for general education; it does not diagnose or treat a health condition.",
+  "ctas": [
+    {
+      "label": "Estimate daily calories",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-limits",
+      "title": "Why estimates differ",
+      "body": "Two equations can give different results for the same person because they use different inputs or weight those inputs differently. The [formula methodology](/methodology/) explains the assumptions behind the estimates.",
+      "items": [
+        {
+          "title": "Body composition",
+          "body": "The Katch-McArdle equation uses lean body mass, the part of your weight that is not fat. If your body fat estimate changes with the measurement method, this equation can give a different result."
+        },
+        {
+          "title": "Resting energy",
+          "body": "The Harris-Benedict equation estimates energy use at rest from age, height, weight, and sex. Its resting estimate does not include what you spend walking to work, doing chores, or training."
+        }
+      ]
+    },
+    {
+      "id": "personal-advice",
+      "title": "When to get advice",
+      "body": "Ask a qualified healthcare professional before using a calorie deficit to change your weight if any of the following apply. You can bring the estimate to that conversation without treating it as a target.",
+      "items": [
+        {
+          "title": "Growth and pregnancy",
+          "body": "Children and teens are still growing. Pregnancy and breastfeeding also change energy needs in ways a general adult estimate does not capture."
+        },
+        {
+          "title": "Treatment and recovery",
+          "body": "If you are recovering from illness or surgery, managing a condition that affects nutrition, or taking medication that affects appetite or blood sugar, ask your care team how changes in food intake may affect you."
+        },
+        {
+          "title": "History of disordered eating",
+          "body": "If tracking calories makes it harder to eat regularly or increases anxiety around food, consider setting the number aside and discussing what kind of support would help with a clinician or registered dietitian."
+        }
+      ]
+    },
+    {
+      "id": "report-an-error",
+      "title": "Report a calculation error",
+      "body": "This is an independent site run by its owner. To report an error through the [contact form](/contact/), include the units, the result you got, and what you expected, using fictional measurements that reproduce the issue."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does a calorie estimate tell me whether I get enough nutrients?",
+      "answer": "No. A daily calorie total does not show whether your diet supplies enough protein, fiber, vitamins, or minerals. Two menus can contain the same calories and provide different nutrients."
+    },
+    {
+      "question": "Can I use the result to decide how much to eat on a race day?",
+      "answer": "No. A typical-day estimate does not account for the duration or intensity of a specific event. It also does not estimate how much fluid you may need during that event."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Medical Disclaimer",
+        "mainEntityOfPage": "https://site.example/medical-disclaimer/",
+        "author": {
+          "@type": "Organization",
+          "name": "Tdee Calculator"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Tdee Calculator"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does a calorie estimate tell me whether I get enough nutrients?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A daily calorie total does not show whether your diet supplies enough protein, fiber, vitamins, or minerals. Two menus can contain the same calories and provide different nutrients."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the result to decide how much to eat on a race day?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A typical-day estimate does not account for the duration or intensity of a specific event. It also does not estimate how much fluid you may need during that event."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

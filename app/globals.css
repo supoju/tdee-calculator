@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+/* This site's stylesheet. It is the site's own file: its engineer writes the
+   design system here (the :root values, the base styles, anything else).
+   The platform ships no values and no base styles. The block below only
+   names Tailwind utilities after CSS variables (bg-accent → var(--accent),
+   rounded-control → var(--radius-control), …) so the site's own markup has
+   class names to use; a variable the site does not define paints nothing. Rename, extend or delete it as the design needs. */
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-foreground: var(--text);
+  --color-muted: var(--text-muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-line: var(--accent-line);
+  --color-secondary: var(--secondary);
+  --color-secondary-ink: var(--secondary-ink);
+  --color-secondary-soft: var(--secondary-soft);
+  --color-secondary-line: var(--secondary-line);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --color-ok-ink: var(--ok-ink);
+  --color-warn-ink: var(--warn-ink);
+  --color-bad-ink: var(--bad-ink);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad-soft: var(--bad-soft);
+  --color-ok-line: var(--ok-line);
+  --color-warn-line: var(--warn-line);
+  --color-bad-line: var(--bad-line);
+
+  --spacing-related: var(--space-related);
+  --spacing-group: var(--space-group);
+  --spacing-section: var(--space-section);
+
+  --text-display: var(--type-display);
+  --text-title: var(--type-title);
+  --text-heading: var(--type-heading);
+  --text-lead: var(--type-lead);
+
+  --radius-panel: var(--radius);
+  --radius-control: var(--radius-control);
+}
+
+.editorial .ss-head, .reading-copy { width: min(100%, 80ch); margin-inline: auto; }
+.reading-copy { line-height: 1.6; overflow-wrap: anywhere; }
+.reading-copy p + p { margin-top: .85em; }
+.reading-copy h3 { margin: 1.45em 0 .35em; }
+.reading-copy figure { margin: 1.5rem 0; }
+.reading-copy figure img { width: 100%; height: auto; }
+.reading-copy details { margin-top: .65rem; background: var(--surface); border-radius: var(--radius-control); padding: .5rem 1rem; }
+.reading-copy summary { cursor: pointer; padding-block: .45rem; font-weight: 650; }
+.reading-copy a { text-decoration: underline; text-underline-offset: .18em; }
+.reading-steps { padding-inline-start: 1.5em; }
+.reading-table { overflow-x: auto; margin-block: 1.5rem; }
+.reading-table table { width: 100%; border-collapse: collapse; text-align: left; }
+.reading-table :is(th,td) { padding: .65rem; border-bottom: 1px solid var(--field-border); }
+.return-link { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+
+.reading-intro .ss-head { max-width: 74ch; margin-inline: auto; }
+.reading-intro h1 { font-size: clamp(2rem, 4.6vw, 3.75rem); text-wrap: balance; }
+.reading-intro .ss-lead { max-width: 64ch; }
+.policy-page .editorial { padding-block: clamp(1rem, 2.5vw, 2rem); }
+.methodology-page .equation { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+.contact-form { display: grid; gap: 1rem; width: min(calc(100% - 2rem), 74ch); margin-inline: auto; }
+.contact-form .ss-action { justify-self: start; }
+.contact-form textarea { resize: vertical; }
+.contact-form [role='status']:empty { margin: 0; }
+
+/* The worked equation carries the numbers; the strip compares their magnitudes. */
+.bmr-contributions { display: flex; gap: 3px; height: 10px; margin-block: .55rem .85rem; border-radius: 4px; overflow: hidden; }
+.bmr-contributions span { flex-basis: 0; background: #206581; }
+.bmr-contributions span:nth-child(even) { background: #447884; }
+.bmr-contributions span.is-minus { background: #647680; }
+
+/* Keep the two short measurements together on a phone. */
+@media (max-width: 600px) {
+  .bench .field-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  .bench .height-fields, .bench .activity-field { grid-column: 1 / -1; }
+  .bench .height-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+}

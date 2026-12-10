@@ -1,0 +1,16 @@
+{
+  "name": "Tdee Calculator",
+  "short_name": "Tdee Calculator",
+  "description": "Estimate maintenance calories, compare activity levels, and see calorie targets and macros. Free, with no signup.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f4f8fa",
+  "theme_color": "#f4f8fa",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

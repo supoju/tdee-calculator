@@ -1,0 +1,33 @@
+{
+  "title": "Tdee Calculator: Contact Us",
+  "description": "Contact the owner about an unexpected calorie estimate, a site problem, a feature suggestion, or a privacy question.",
+  "h1": "Contact Us",
+  "heroText": "Use the form on this page to write to the owner. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-send",
+      "title": "What to Include",
+      "body": "",
+      "items": [
+        {
+          "title": "Unexpected result",
+          "body": "Use made-up inputs that reproduce the issue. Include the units, activity level, and formula, plus what the [calculator](/) returned and what you expected."
+        },
+        {
+          "title": "Site issue or suggestion",
+          "body": "Name the page and describe what you were trying to do. For a broken page or action, include your browser, device, and steps to reproduce the problem."
+        },
+        {
+          "title": "Privacy question",
+          "body": "Describe the request without including body measurements or health details. The [privacy policy](/privacy/) explains how to clear details saved on your device."
+        }
+      ]
+    },
+    {
+      "id": "replies",
+      "title": "Replies and Scope",
+      "body": "Include a reply address if you want a response; there is no guaranteed response time. The form cannot provide medical advice or recommend a calorie target for you."
+    }
+  ]
+}

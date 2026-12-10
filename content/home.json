@@ -1,0 +1,169 @@
+{
+  "title": "Tdee Calculator: Free Daily Calorie Estimate",
+  "description": "Use Tdee Calculator to estimate maintenance calories, compare formulas, and check your daily target. Free, with no account needed.",
+  "h1": "Tdee Calculator: Daily Calories",
+  "heroText": "Find your estimated maintenance calories for a typical day. The full calculation is free, runs in your browser, and requires no account.",
+  "ctas": [
+    {
+      "label": "Calculate",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "From Inputs to Calories",
+      "body": "Total daily energy expenditure is the energy you use over a whole day: resting needs, digestion, exercise, and everyday movement. Start with the week you normally live, not the week you plan to start.",
+      "steps": [
+        {
+          "title": "Use current measurements",
+          "body": "Start with age, weight, height, and the sex coefficient used by the equation. Use pounds and feet or inches, or kilograms and centimeters. Use your current weight rather than the weight you hope to reach."
+        },
+        {
+          "title": "Count the whole week",
+          "body": "Think about how much you sit, stand, walk, carry, and train. Three workouts in a sitting-heavy week may not describe the same activity as three workouts plus shifts spent walking. A watch's exercise calories are not another number to add on top of an estimate that already includes those sessions."
+        },
+        {
+          "title": "Read the maintenance result",
+          "body": "The activity multiplier scales the resting estimate up to a full day. For a resting estimate of 1,600 calories, multiplying by 1.375 gives 2,200 calories per day. Using 1.55 instead gives 2,480, a difference of 280 calories before changing any body measurements."
+        }
+      ]
+    },
+    {
+      "id": "formula-comparison",
+      "title": "Compare the Formulas",
+      "body": "A formula comparison keeps your activity level fixed so you can see how much the choice of resting-energy equation changes the answer. The spread between equations is not a personal error margin.",
+      "items": [
+        {
+          "title": "Mifflin–St Jeor",
+          "body": "Use this starting equation if you don't know your body composition. The [1990 resting energy study](https://agris.fao.org/search/en/providers/122535/records/65de26fe7c7033e84be9ee76) derived it from measurements in 498 adults."
+        },
+        {
+          "title": "Revised Harris–Benedict",
+          "body": "This equation weights the same basic measurements differently. See [the formula coefficients and sources](/methodology/) to trace the arithmetic."
+        },
+        {
+          "title": "Katch–McArdle",
+          "body": "This approach uses lean mass. At 80 kg and 25% body fat, the calculation starts with 80 × 0.75 = 60 kg of lean mass. Try the [body fat calculator](/body-fat-tdee-calculator/) if you know your body fat percentage."
+        }
+      ]
+    },
+    {
+      "id": "calorie-goals",
+      "title": "Set a Calorie Target",
+      "body": "Maintenance is the reference point for a daily calorie target. A calorie deficit puts the target below maintenance; a calorie surplus puts it above.",
+      "items": [
+        {
+          "title": "Compare the gaps",
+          "body": "If estimated maintenance is 2,400 calories per day, 2,200 is 200 below it and 2,600 is 200 above it. These examples show the arithmetic, not how fast anyone will lose or gain weight."
+        },
+        {
+          "title": "Read macros in grams",
+          "body": "Protein and carbohydrate each provide about 4 calories per gram; fat provides about 9. For example, 120 g protein, 250 g carbohydrate, and 80 g fat add up to about 2,200 calories."
+        }
+      ]
+    },
+    {
+      "id": "accuracy",
+      "title": "Check Against Your Trend",
+      "body": "Treat the estimate as a starting point and check it against 2–3 weeks of your own records before drawing conclusions from the scale.",
+      "steps": [
+        {
+          "title": "Keep conditions comparable",
+          "body": "Record your intake and weigh under similar conditions, such as in the morning before breakfast. Note travel, unusually salty meals, or changes to training so a short-lived shift doesn't look like a new baseline."
+        },
+        {
+          "title": "Compare averages",
+          "body": "Compare weekly average weights rather than the first and last weigh-ins. If weight is roughly steady and the records are consistent, average recorded intake offers a starting estimate of what maintained your weight during that period."
+        },
+        {
+          "title": "Check the inputs again",
+          "body": "If the trend differs from what you expected, look for missing portions or a change in routine before judging the formula. Recalculate after a lasting change, then watch the next set of averages rather than reacting to the next morning's number."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Common Questions",
+      "body": "For questions about using the number in meal planning or about who should not use it, start here."
+    },
+    {
+      "id": "back-to-calculator",
+      "title": "Calculate Your Estimate",
+      "body": "Use the calculator above with your own measurements."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are Calories on food labels the same as kcal?",
+      "answer": "Yes. One food Calorie is one kilocalorie (kcal). A snack labeled 150 Calories counts as 150 kcal."
+    },
+    {
+      "question": "Do I need to eat the same number of calories every day?",
+      "answer": "No. A daily figure can serve as a planning average. For example, 2,000 per day corresponds to 14,000 over seven days, even if individual days differ."
+    },
+    {
+      "question": "Can I use this during pregnancy or breastfeeding?",
+      "answer": "No. Like the [NIDDK Body Weight Planner](https://www.niddk.nih.gov/bwp), this tool is for adults and isn't intended for use during pregnancy or breastfeeding. See the [medical disclaimer](/medical-disclaimer/) for scope."
+    },
+    {
+      "question": "Who runs this calculator?",
+      "answer": "This is an independent site run by its owner. You can [read about the site](/about/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Tdee Calculator",
+        "url": "https://site.example/",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are Calories on food labels the same as kcal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. One food Calorie is one kilocalorie (kcal). A snack labeled 150 Calories counts as 150 kcal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to eat the same number of calories every day?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A daily figure can serve as a planning average. For example, 2,000 per day corresponds to 14,000 over seven days, even if individual days differ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use this during pregnancy or breastfeeding?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Like the NIDDK Body Weight Planner, this tool is for adults and isn't intended for use during pregnancy or breastfeeding. See the medical disclaimer for scope."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who runs this calculator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This is an independent site run by its owner. You can read about the site."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
