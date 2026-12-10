@@ -1,0 +1,41 @@
+{
+  "title": "Tdee Calculator: About Us",
+  "description": "Find out who runs Tdee Calculator, how it handles calorie calculations and where to report a result that looks wrong.",
+  "h1": "About Us",
+  "heroText": "Tdee Calculator is for adults who want a starting estimate of how much energy they use in a typical day.",
+  "ctas": [
+    {
+      "label": "Estimate daily calories",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculation",
+      "title": "How the estimate is made",
+      "body": "Your browser uses the measurements and activity information you enter to calculate resting energy and daily calorie needs. See the [formulas and units](/methodology/) to follow the arithmetic."
+    },
+    {
+      "id": "scope",
+      "title": "What it leaves out",
+      "body": "The calculator does not log meals or turn a result into a meal plan. See the [medical disclaimer](/medical-disclaimer/) for guidance on using an estimate."
+    },
+    {
+      "id": "ownership",
+      "title": "Who runs the site",
+      "body": "This is an independent site run by its owner. To report a suspected error in a formula or result, use the [contact form](/contact/) and include the page, the units used and the result you expected; sample values are fine."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "headline": "About Us",
+    "url": "https://site.example/about/",
+    "author": {
+      "@type": "Organization",
+      "name": "Tdee Calculator"
+    },
+    "name": "About Us"
+  }
+}

@@ -1,0 +1,984 @@
+{
+  "title": "TDEE Calculator: Estimate Your Daily Calories",
+  "description": "Estimate maintenance calories, compare activity levels, and see calorie targets and macros. Free, with no signup.",
+  "brandName": "Tdee Calculator",
+  "domain": "tdee-tdeego-https-tdeecalculator-net.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Tdee Calculator: Free Daily Calorie Estimate",
+      "description": "Use Tdee Calculator to estimate maintenance calories, compare formulas, and check your daily target. Free, with no account needed.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Calculator",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "a9125d59479212a40b3c7230c2792183dd7579746407e48a35d340eff7506d29",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:0fea18c8068a3f6d4dc70b85d09fcdb86cf67471f0ad360f80a7d07d1b1d164f",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/body-fat-tdee-calculator/",
+      "contentKey": "body-fat",
+      "title": "Tdee Calculator With Body Fat: Free Calorie Estimate",
+      "description": "Use this free Tdee Calculator with body fat to estimate lean body mass and maintenance calories. Check your result against a worked example.",
+      "index": true,
+      "canonical": "/body-fat-tdee-calculator/",
+      "navLabel": "Body Fat Calculator",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/body-fat-tdee-calculator/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "9536b3ccf306d0f04de71778ae77e17f843fe8c9a9a64809b066968da3f37842",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:941f106f59c2202a60907b30b9924669066201d46e8a41d8110d396b7860fdc2",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "Tdee Calculator: About Us",
+      "description": "Find out who runs Tdee Calculator, how it handles calorie calculations and where to report a result that looks wrong.",
+      "index": true,
+      "canonical": "/about/",
+      "navLabel": "About Us",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "30fe46400727990f1f58111b71fa973d770ec29f2781ea682c56833f79ae7691",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:ab2e2121e902f53e3c07983bf08a447807558fa26f6b239c92567f64a61d1ba7",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "title": "Tdee Calculator: TDEE Calculation Method and Units",
+      "description": "Check the TDEE calculation method: convert pounds and inches, apply the activity multiplier, and round the daily calorie estimate.",
+      "index": true,
+      "canonical": "/methodology/",
+      "navLabel": "Methodology",
+      "role": "article",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/methodology/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "edcee531eaaf53054b6cda1783ab5ae532ac03264ba3e9cf2f7b04116a2e529a",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:e28dfe5b2e0b262d87aead276e72767b332f18251bdac2b5c47f9cf18bf90396",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/medical-disclaimer/",
+      "contentKey": "medical-disclaimer",
+      "title": "Tdee Calculator: Medical Disclaimer",
+      "description": "Read the medical disclaimer before using a daily calorie estimate to make decisions about what to eat.",
+      "index": true,
+      "canonical": "/medical-disclaimer/",
+      "navLabel": "Medical Disclaimer",
+      "role": "legal",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/medical-disclaimer/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "98d3c7719ded6b902262dca27211e05fbe67b10e74e49feec83293a2ec6b5912",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:04cb072f83fe5ad80dbcd63597e6f1f84a5e49ae8d2a71b3786aa06478c342e2",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Tdee Calculator: Contact Us",
+      "description": "Contact the owner about an unexpected calorie estimate, a site problem, a feature suggestion, or a privacy question.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact Us",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "a5c38e06655d0288c819dd16d09dc174eba303e8fe8aa0ab1116c4a6cfa2e024",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:73f4d1234c28912dfa5e4f0d235222f7214385b61f34e570af7f46faf9b01653",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Tdee Calculator: Privacy Policy",
+      "description": "See how calculator inputs are handled and what happens when you send a message through the contact form.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "28c49c16046c42f62c37719d5932b9636f61be196684349dbfe21f7301859c03",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:0291dd1806d17cffff26f0be4603a49bb3f82660c5b6290587d60d33491b8598",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Tdee Calculator: Terms of Use",
+      "description": "Read the terms for using the free calorie calculators, keeping a result, and sharing it with someone else.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms of Use",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "01bc74693bcd919dcc03e3c8743d80032d0cb3c2128734f35433dbae421f350a",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:f5028c4bac51c5d3974f5321d538ce1c050d307e2f07c1da123c81c5db3e5b30",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Calculator",
+      "href": "/"
+    }
+  ],
+  "navGroups": [
+    {
+      "label": "Guides",
+      "items": [
+        {
+          "label": "Body Fat Calculator",
+          "href": "/body-fat-tdee-calculator/"
+        },
+        {
+          "label": "Methodology",
+          "href": "/methodology/"
+        }
+      ]
+    }
+  ],
+  "navMore": [],
+  "design": {
+    "background": "#f4f8fa",
+    "surface": "#ffffff",
+    "text": "#162d3b",
+    "accent": "#125070",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "sectionSequence": [],
+    "density": "compact",
+    "motion": "subtle",
+    "motionMotifs": [
+      ""
+    ],
+    "typeScale": 1.45,
+    "headingWeight": 400,
+    "headingCase": "none",
+    "contentMeasure": 76,
+    "maxWidth": 1184,
+    "colors": {
+      "background": "#f4f8fa",
+      "surface": "#ffffff",
+      "text": "#162d3b",
+      "accent": "#125070",
+      "secondary": "#255e68",
+      "gradient": {
+        "angle": 165,
+        "from": "#d9e4e9",
+        "to": "#b0c6d1"
+      },
+      "font": "'DM Sans', sans-serif",
+      "headingFont": "'Suez One', Georgia, serif"
+    },
+    "variantDefaults": {
+      "tool": ""
+    },
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.1
+      },
+      "headingTracking": "-0.02em",
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 0.8,
+        "ease": "ease-out"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "See what a day burns",
+      "lede": "Estimate your daily maintenance calories and see how your activity level changes the answer."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "variant": "morning-stage",
+          "children": [
+            {
+              "type": "hero"
+            },
+            {
+              "type": "tool",
+              "variant": "split-energy-readout",
+              "capability": "daily-energy"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "source": "how-it-works"
+        },
+        {
+          "type": "cards",
+          "source": "formula-comparison"
+        },
+        {
+          "type": "prose",
+          "source": "calorie-goals"
+        },
+        {
+          "type": "media",
+          "source": "calorie-goals"
+        },
+        {
+          "type": "steps",
+          "source": "accuracy"
+        },
+        {
+          "type": "media",
+          "source": "accuracy"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "source": "back-to-calculator"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/body-fat-tdee-calculator/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "split-energy-readout",
+            "capability": "lean-energy"
+          },
+          {
+            "type": "steps",
+            "source": "lean-body-mass"
+          },
+          {
+            "type": "media",
+            "source": "lean-body-mass"
+          },
+          {
+            "type": "steps",
+            "source": "katch-mcardle"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "back-to-calculator"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/methodology/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "steps",
+            "source": "units"
+          },
+          {
+            "type": "prose",
+            "source": "equations"
+          },
+          {
+            "type": "prose",
+            "source": "activity"
+          },
+          {
+            "type": "steps",
+            "source": "rounding"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "calculation"
+          },
+          {
+            "type": "prose",
+            "source": "scope"
+          },
+          {
+            "type": "prose",
+            "source": "ownership"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "shipsite-contact-form"
+          },
+          {
+            "type": "prose",
+            "source": "what-to-send"
+          },
+          {
+            "type": "prose",
+            "source": "replies"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/medical-disclaimer/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "formula-limits"
+          },
+          {
+            "type": "prose",
+            "source": "personal-advice"
+          },
+          {
+            "type": "prose",
+            "source": "report-an-error"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "contact-messages"
+          },
+          {
+            "type": "prose",
+            "source": "privacy-requests"
+          },
+          {
+            "type": "prose",
+            "source": "site-operator"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "use-your-result"
+          },
+          {
+            "type": "prose",
+            "source": "acceptable-use"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "group",
+            "variant": "morning-stage",
+            "children": [
+              {
+                "type": "hero"
+              },
+              {
+                "type": "tool",
+                "variant": "split-energy-readout",
+                "capability": "daily-energy"
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "source": "how-it-works"
+          },
+          {
+            "type": "cards",
+            "source": "formula-comparison"
+          },
+          {
+            "type": "prose",
+            "source": "calorie-goals"
+          },
+          {
+            "type": "media",
+            "source": "calorie-goals"
+          },
+          {
+            "type": "steps",
+            "source": "accuracy"
+          },
+          {
+            "type": "media",
+            "source": "accuracy"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "back-to-calculator"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [
+    {
+      "id": "daily-energy",
+      "title": "Calculate",
+      "summary": "在浏览器执行基础公式；使用同一个工作台接入原始单位和完整冻结规格，归一化字段不是额外可见表单。",
+      "operation": "formula",
+      "params": {
+        "expression": "(10 * weight_kg + 6.25 * height_cm - 5 * age_years + sex_term) * activity_factor",
+        "precision": 0,
+        "unit": "kcal/day"
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "匿名浏览器运算，不上传。",
+      "inputs": [
+        {
+          "id": "weight_kg",
+          "kind": "number",
+          "label": "Weight (kg)",
+          "required": true
+        },
+        {
+          "id": "height_cm",
+          "kind": "number",
+          "label": "Height (cm)",
+          "required": true
+        },
+        {
+          "id": "age_years",
+          "kind": "number",
+          "label": "Age",
+          "required": true
+        },
+        {
+          "id": "sex_term",
+          "kind": "select",
+          "label": "Sex coefficient",
+          "options": [
+            {
+              "value": "5",
+              "label": "Male"
+            },
+            {
+              "value": "-161",
+              "label": "Female"
+            }
+          ]
+        },
+        {
+          "id": "activity_factor",
+          "kind": "select",
+          "label": "Activity level",
+          "options": [
+            {
+              "value": "1.2",
+              "label": "Sedentary ×1.2"
+            },
+            {
+              "value": "1.375",
+              "label": "Light ×1.375"
+            },
+            {
+              "value": "1.55",
+              "label": "Moderate ×1.55"
+            },
+            {
+              "value": "1.725",
+              "label": "Very active ×1.725"
+            },
+            {
+              "value": "1.9",
+              "label": "Extra active ×1.9"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "value",
+          "label": "Estimated maintenance"
+        }
+      ],
+      "states": {
+        "idle": "Ready",
+        "working": "Working…",
+        "success": "Done",
+        "error": "That did not work",
+        "empty": "No result yet"
+      },
+      "validation": [],
+      "limits": {},
+      "telemetry": [
+        "daily-energy-run"
+      ]
+    },
+    {
+      "id": "lean-energy",
+      "title": "Calculate",
+      "summary": "Evaluate a declared arithmetic expression over the visitor's numeric inputs.",
+      "operation": "formula",
+      "params": {
+        "expression": "(370 + 21.6 * weight_kg * (1 - body_fat / 100)) * activity_factor",
+        "precision": 0,
+        "unit": "kcal/day"
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Runs entirely in this browser. Nothing is uploaded.",
+      "inputs": [
+        {
+          "id": "weight_kg",
+          "kind": "number",
+          "label": "Weight (kg)",
+          "required": true
+        },
+        {
+          "id": "body_fat",
+          "kind": "number",
+          "label": "Body fat (%)",
+          "required": true
+        },
+        {
+          "id": "activity_factor",
+          "kind": "select",
+          "label": "Activity level",
+          "options": [
+            {
+              "value": "1.2",
+              "label": "Sedentary ×1.2"
+            },
+            {
+              "value": "1.375",
+              "label": "Light ×1.375"
+            },
+            {
+              "value": "1.55",
+              "label": "Moderate ×1.55"
+            },
+            {
+              "value": "1.725",
+              "label": "Very active ×1.725"
+            },
+            {
+              "value": "1.9",
+              "label": "Extra active ×1.9"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "value",
+          "label": "Estimated maintenance"
+        }
+      ],
+      "states": {
+        "idle": "Ready",
+        "working": "Working…",
+        "success": "Done",
+        "error": "That did not work",
+        "empty": "No result yet"
+      },
+      "validation": [],
+      "limits": {},
+      "telemetry": [
+        "lean-energy-run"
+      ]
+    }
+  ],
+  "toolSpecs": [],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "formula"
+    ],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {
+    "analytics": "none",
+    "requiresConsent": true
+  },
+  "demandSelectionHash": "4ec90f27abd79c8bf9e1eaeed9a797ceb0cb075dc255512afedfa826952ec37e",
+  "assetPlan": [
+    {
+      "path": "/images/feet-scale.png",
+      "subject": "Feet on an analog scale",
+      "purpose": "",
+      "alt": "Feet standing on a pink analog scale",
+      "source": "https://images.pexels.com/photos/6975468/pexels-photo-6975468.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/woman-checking-weight-on-scales-in-studio-6975468/",
+      "license": "pexels-license",
+      "attribution": "SHVETS production via Pexels",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/kitchen-scale.png",
+      "subject": "A bowl on a kitchen scale",
+      "purpose": "",
+      "alt": "A hand placing a bowl on an analog kitchen scale",
+      "source": "https://images.pexels.com/photos/7299855/pexels-photo-7299855.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-person-weighing-the-ingredients-on-the-bowl-7299855/",
+      "license": "pexels-license",
+      "attribution": "Ksenia Chernaya via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "calorie-goals",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/note-hand.png",
+      "subject": "Writing in an open notebook",
+      "purpose": "",
+      "alt": "Hands writing in an open white notebook",
+      "source": "https://images.pexels.com/photos/5185173/pexels-photo-5185173.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/person-writing-on-a-white-notebook-5185173/",
+      "license": "pexels-license",
+      "attribution": "cottonbro studio via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "accuracy",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/desk-day.png",
+      "subject": "A seated workday at a laptop",
+      "purpose": "",
+      "alt": "A person seated at a desk with a laptop and sticky notes",
+      "source": "https://images.pexels.com/photos/5882647/pexels-photo-5882647.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/sticky-notes-and-office-supplies-on-the-desk-5882647/",
+      "license": "pexels-license",
+      "attribution": "kaboompics via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "how-it-works",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    }
+  ],
+  "recipeCss": ":root{--background:#f4f8fa;--surface:#ffffff;--text:#162d3b;--accent:#125070;--secondary:#255e68;--stage:#badbe7;--field-border:#526d7c;--font:'DM Sans',sans-serif;--heading:'Suez One',Georgia,serif;--radius:12px;--measure:76ch}*{box-sizing:border-box}body{margin:0;background:var(--background);color:var(--text);font:16px/1.55 var(--font)}.container{width:min(1184px,calc(100% - 32px));margin-inline:auto}.section{padding-block:48px}.morning-stage{background:var(--stage)}h1,h2,h3,.lead{text-wrap:balance}h1,h2{font-family:var(--heading);font-weight:400;line-height:1.12}h1{font-size:56px}h2{font-size:32px}h3{font-size:22px}p,li,figcaption{text-wrap:pretty}small,label{font-size:14px}.reading{max-width:var(--measure);margin-inline:auto}.bench{background:var(--surface);padding:24px;border-radius:var(--radius)}.readout{background:#e3eff3;padding:16px;border-radius:8px;font-variant-numeric:tabular-nums}input,select,textarea,button{font:inherit;min-height:44px;border:1px solid var(--field-border);border-radius:6px;color:inherit;background:var(--surface);padding:8px 12px;min-width:0;transition:background-color 130ms ease}input:not([type=checkbox]):not([type=radio]),select,textarea{width:100%}input[type=checkbox],input[type=radio]{accent-color:var(--accent);min-height:0}select{appearance:none;padding-right:32px}.select{position:relative;display:block}.select::after{content:'';pointer-events:none;position:absolute;right:14px;top:16px;width:8px;height:8px;border:solid var(--text);border-width:0 2px 2px 0;transform:rotate(45deg)}select:hover,input:hover,textarea:hover,button:hover,summary:hover{background-color:#e3eff3}button:active,input:active,select:active,textarea:active,summary:active{background-color:#c7dde7}.seg button{border:2px solid var(--field-border);cursor:pointer}.seg button[aria-pressed=true]{background:#e3eff3;border-color:#125070;color:#123a50;font-weight:700}.seg button:hover{background:#c7dde7}.seg button[aria-pressed=true]:hover{background:#badbe7}.seg button:active,.seg button[aria-pressed=true]:active{background:#9ac5d6;border-color:#09334a}.primary{background:var(--accent);color:white;min-width:min(160px,100%)}.primary:hover{background:#0e435e}.primary:active{background:#09334a}.primary[aria-disabled=true],button:disabled,input:disabled,select:disabled,textarea:disabled{background:#d2e3eb;color:#385464}.primary[aria-disabled=true]:active{background:#badbe7}:focus-visible{outline:3px solid #125070;outline-offset:2px}a{color:var(--accent);text-underline-offset:3px}a:hover{color:#09334a}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:8px;text-align:left}tbody tr:nth-child(odd){background:#e3eff3}img{display:block;max-width:100%;height:auto}@media(max-width:780px){h1{font-size:32px}.section{padding-block:32px}.bench{padding:12px}.primary{width:100%}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "daily-energy",
+      "lean-energy"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Suez+One:wght@400;700&display=swap"
+  ],
+  "ogImage": "/images/feet-scale.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Calculators",
+      "links": [
+        {
+          "label": "Calculator",
+          "href": "/"
+        },
+        {
+          "label": "Body Fat Calculator",
+          "href": "/body-fat-tdee-calculator/"
+        },
+        {
+          "label": "Methodology",
+          "href": "/methodology/"
+        }
+      ]
+    },
+    {
+      "title": "Site",
+      "links": [
+        {
+          "label": "About Us",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact Us",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Medical Disclaimer",
+          "href": "/medical-disclaimer/"
+        },
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Use",
+          "href": "/terms/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "This is an independent site run by its owner. Calorie estimates are not medical advice."
+}

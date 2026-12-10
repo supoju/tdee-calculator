@@ -1,0 +1,133 @@
+{
+  "title": "Tdee Calculator With Body Fat: Free Calorie Estimate",
+  "description": "Use this free Tdee Calculator with body fat to estimate lean body mass and maintenance calories. Check your result against a worked example.",
+  "h1": "Body Fat Calculator for TDEE",
+  "heroText": "Use this free Tdee Calculator with body fat to estimate your daily calorie needs from a body fat percentage you already know. This page uses the Katch-McArdle equation.",
+  "ctas": [
+    {
+      "label": "Check the formulas",
+      "href": "/methodology/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "lean-body-mass",
+      "title": "Estimate lean body mass",
+      "body": "Lean body mass is your weight minus the estimated weight of your body fat. It includes bone, organs and water as well as muscle, so it is not a measure of muscle alone.",
+      "steps": [
+        {
+          "title": "Match the measurements",
+          "body": "Use a weight and body fat reading from around the same time. Pairing today's weight with a reading from before a substantial weight change can give a misleading picture of your current body composition."
+        },
+        {
+          "title": "Turn the percentage into a fraction",
+          "body": "Divide the percentage by 100 in the calculation. A reading of 20% means 0.20 of your weight is estimated to be fat, leaving a fraction of 0.80 for lean mass."
+        },
+        {
+          "title": "Multiply by body weight",
+          "body": "At 80 kg, multiply 80 by 0.80 to get 64 kg of lean mass. As a cross-check, the remaining 16 kg plus the lean portion should add up to the original weight."
+        },
+        {
+          "title": "Use another method if needed",
+          "body": "If you don't have a credible body fat reading, use the [daily calorie estimate](/) instead of supplying a guess. You can still estimate a daily total using age, height, weight and activity."
+        }
+      ]
+    },
+    {
+      "id": "katch-mcardle",
+      "title": "From lean mass to calories",
+      "body": "Katch-McArdle estimates resting energy in kcal per day as 370 + 21.6 × lean mass in kilograms. The activity multiplier scales that resting figure to an estimate for a full day.",
+      "items": [
+        {
+          "title": "Interpret the result",
+          "body": "The example shows how the arithmetic responds to one input change. It does not establish how close either estimate is to your actual energy use. Read the [medical disclaimer](/medical-disclaimer/) before relying on it for health decisions."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Check the resting figure",
+          "body": "With 64 kg of lean mass, the equation gives 370 + 21.6 × 64 = 1,752.4 kcal per day at rest. This intermediate number is lower than the daily total in the next step."
+        },
+        {
+          "title": "Scale for activity",
+          "body": "At an activity multiplier of 1.55, the same example gives 1,752.4 × 1.55 = 2,716.22 kcal per day, or about 2,716 maintenance calories. That is the result to compare with another daily total."
+        },
+        {
+          "title": "See what an uncertain reading changes",
+          "body": "At the same 80 kg and activity level, a reading two percentage points higher lowers the estimate by about 54 kcal per day. The difference comes from 1.6 kg less estimated lean mass."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Body fat questions",
+      "body": "A body composition report can list bone mass and water alongside fat and lean mass. The questions below explain which figures can help you check your calorie estimate."
+    },
+    {
+      "id": "back-to-calculator",
+      "title": "Calculate your daily calories",
+      "body": "[Calculate daily calories](/body-fat-tdee-calculator/#calculator) using your own measurements."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I enter BMI instead of body fat percentage?",
+      "answer": "No. [Body mass index, or BMI, compares weight with height](https://www.cdc.gov/bmi/about/index.html) and does not directly measure body fat. A BMI of 25 is not a body fat reading of 25%. Check that your report actually labels the number as body fat before using it here."
+    },
+    {
+      "question": "Why does a different calculator give me a different result?",
+      "answer": "Check the equation and compare the activity numbers, not just the activity labels. Two tools can both say ‘moderately active’ and handle that description differently. If the resting figures already disagree, compare the units and formula before trying to explain the difference through activity."
+    },
+    {
+      "question": "Does this calorie result tell me my macro split?",
+      "answer": "No. A calorie total describes energy, while a macro split describes how that energy is divided among protein, carbohydrates and fat. Two meals can have the same calories and very different proportions, so you cannot infer a split from the calorie result alone."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Tdee Calculator",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Web browser",
+        "url": "https://site.example/body-fat-tdee-calculator/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I enter BMI instead of body fat percentage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Body mass index, or BMI, compares weight with height and does not directly measure body fat. A BMI of 25 is not a body fat reading of 25%. Check that your report actually labels the number as body fat before using it here."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a different calculator give me a different result?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check the equation and compare the activity numbers, not just the activity labels. Two tools can both say ‘moderately active’ and handle that description differently. If the resting figures already disagree, compare the units and formula before trying to explain the difference through activity."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this calorie result tell me my macro split?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A calorie total describes energy, while a macro split describes how that energy is divided among protein, carbohydrates and fat. Two meals can have the same calories and very different proportions, so you cannot infer a split from the calorie result alone."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
