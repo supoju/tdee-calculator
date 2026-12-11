@@ -956,7 +956,7 @@
           "href": "/about/"
         },
         {
-          "label": "Contact Us",
+          "label": "Contact",
           "href": "/contact/"
         }
       ]
@@ -973,7 +973,7 @@
           "href": "/privacy/"
         },
         {
-          "label": "Terms of Use",
+          "label": "Terms",
           "href": "/terms/"
         }
       ]

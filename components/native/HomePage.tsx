@@ -31,6 +31,7 @@ export function CalculatorPage({route, config, content, lean = false}: NativeRou
         <HeroTool title={content.h1} lead={content.heroText} className="calculator-hero">
           <EnergyCalculator t={t} lean={lean} />
         </HeroTool>
+        {!lean && <div className="ss-lines"><p><time dateTime="2026-12-11">Last updated December 11, 2026</time></p></div>}
         {sections}
       </main>
       <SiteFooter config={config} path={route.path} />

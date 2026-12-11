@@ -1,20 +1,30 @@
 {
-  "title": "Tdee Calculator: TDEE Calculation Method and Units",
-  "description": "Check the TDEE calculation method: convert pounds and inches, apply the activity multiplier, and round the daily calorie estimate.",
-  "h1": "Methodology: TDEE Calculation Method",
-  "heroText": "Follow the TDEE calculation method from your measurements to a whole number in calories per day. The worked checks show where unit conversions and rounding matter.",
+  "title": "How Accurate Is TDEE? | TDEE Formula Sources | TDEEGo",
+  "description": "Learn what affects TDEE estimate accuracy, how activity choices change your maintenance calories, and how to check the estimate against your own trend.",
+  "h1": "How accurate is a TDEE estimate?",
+  "heroText": "TDEE estimate accuracy depends on two things: how closely the formula estimates your energy use at rest and how well your chosen activity level reflects an ordinary week.",
   "ctas": [
     {
-      "label": "Estimate daily calories",
-      "href": "/",
+      "label": "Try the calculator",
+      "href": "/#calculator",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "units",
-      "title": "Convert the inputs",
-      "body": "Use kilograms for weight and centimeters for height in the equations below. A dietary Calorie is one kilocalorie (kcal); the equations estimate energy in kcal per day.",
+      "id": "equations",
+      "title": "TDEE formula sources",
+      "body": "Basal metabolic rate is energy use at rest under standardized conditions. Predictive equations give an estimate of resting needs; they do not reproduce a measurement under those conditions. The equations use kilograms for weight and centimeters for height, and return kilocalories (kcal) per day. One dietary Calorie is one kcal.",
+      "items": [
+        {
+          "title": "Mifflin-St Jeor",
+          "body": "The [original Mifflin–St Jeor study](https://pubmed.ncbi.nlm.nih.gov/2305711/) describes the resting-energy equation. Use 10W + 6.25H − 5A, then add 5 for the male equation or subtract 161 for the female equation. W is weight in kilograms, H height in centimeters and A age in years."
+        },
+        {
+          "title": "Katch-McArdle",
+          "body": "This equation uses a lean mass term instead of age, height and the sex-specific constant. Follow the substitution in the [body fat calculator example](/body-fat-tdee-calculator/)."
+        }
+      ],
       "steps": [
         {
           "title": "Convert pounds to kilograms",
@@ -27,36 +37,14 @@
       ]
     },
     {
-      "id": "equations",
-      "title": "Check the coefficients",
-      "body": "Basal metabolic rate is energy use at rest under standardized conditions. Predictive equations give an estimate of resting needs; they do not reproduce a measurement under those conditions.",
-      "items": [
-        {
-          "title": "Mifflin-St Jeor",
-          "body": "Use 10W + 6.25H − 5A, then add 5 for the male equation or subtract 161 for the female equation. W is weight in kilograms, H height in centimeters and A age in years."
-        },
-        {
-          "title": "Katch-McArdle",
-          "body": "This equation uses a lean mass term instead of age, height and the sex-specific constant. Follow the substitution in the [body fat calculator example](/body-fat-tdee-calculator/)."
-        }
-      ]
-    },
-    {
       "id": "activity",
-      "title": "Apply activity once",
-      "body": "The activity multiplier is unitless: it turns an estimate in kcal per day at rest into kcal per day for the selected activity level. It is not a separate exercise calorie count.",
+      "title": "What changes when you pick a different activity level?",
+      "body": "The activity multiplier is unitless: it turns an estimate in kcal per day at rest into kcal per day for the selected activity level. It is not a separate exercise calorie count. From lowest to highest, the form offers Sedentary, Lightly active, Moderately active, Very active and Extra active. Moving up raises your daily maintenance estimate without changing the resting estimate. These are broad categories: two people choosing the same level may move quite differently.",
       "items": [
         {
           "title": "Use a representative week",
           "body": "Consider movement at work and on ordinary days, not just planned exercise. If you're checking one calculator against another, match the numerical factor before comparing their totals."
-        }
-      ]
-    },
-    {
-      "id": "rounding",
-      "title": "Round the displayed result",
-      "body": "Keep intermediate values unrounded when checking the calculation, then round the daily total to the nearest whole calorie. Rounding earlier can change the last digit.",
-      "items": [
+        },
         {
           "title": "Flag a mismatch",
           "body": "If the difference persists after checking the arithmetic, [report the result](/contact/) with your units, equation and activity level."
@@ -68,12 +56,23 @@
           "body": "For a resting estimate of 1,600.6 and a factor of 1.55, the unrounded total is 2,480.93, which displays as 2,481. Rounding the resting estimate first gives 1,601 × 1.55 = 2,481.55, which rounds to 2,482."
         }
       ]
+    },
+    {
+      "id": "trend",
+      "title": "Check the estimate against your own trend",
+      "body": "Compare your average daily intake over several representative weeks with your weight trend over those same weeks. Weigh under similar conditions and compare weekly averages rather than single weigh-ins, which can shift with water retention and meals.",
+      "items": [
+        {
+          "title": "Interpret the direction",
+          "body": "If your average weight is roughly steady, your average intake is a practical starting point for maintenance. A sustained rise suggests intake may be above maintenance; a sustained fall suggests it may be below. Treat the direction as a clue, not a precise correction: intake logs and weight trends both have limits."
+        }
+      ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Methodology: TDEE Calculation Method",
+    "headline": "How accurate is a TDEE estimate?",
     "url": "https://site.example/methodology/",
     "author": {
       "@type": "Organization",

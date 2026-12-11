@@ -59,11 +59,12 @@ export function EnergyCalculator({t, lean=false}:{t:UiStrings; lean?:boolean}) {
       <p className="energy-note">{t.private}</p>
     </form>
     <section className={result ? "readout" : undefined} ref={output} aria-label={result ? t.result : undefined}>
-      {result && <p>{t.maintenance}</p>}
+      {result && <p>{lean ? t.maintenance : "Estimated daily maintenance calories"}</p>}
       <output id={`${id}-output`} className={result ? "energy-value" : undefined} data-tool-output data-capability-output aria-live={submission.state === "error" ? "assertive" : "polite"} aria-atomic="true">
         {result ? <>{fmt(result.maintenance)} <small>{t.calories}</small></> : submission.state === "error" ? submission.message : null}
       </output>
       {result && <>
+      {!lean && <p><a href="/methodology/">Check how accurate your estimate is</a></p>}
       <dl><div><dt>{t.resting}</dt><dd>{fmt(result.bmr)} {t.calories}</dd></div>{result.leanMass!==undefined&&<div><dt>{t.leanMass}</dt><dd>{fmt(result.leanMass,3)} kg</dd></div>}</dl>
       <details><summary>{t.working}</summary><p>{result.terms.map((x,i)=>`${i?(x<0?" − ":" + "):""}${fmt(Math.abs(x),3)}`).join("")} ≈ {fmt(result.bmr,3)}</p><div className="bmr-contributions" aria-hidden="true">{result.terms.map((term,index)=><span key={index} className={term<0?"is-minus":undefined} style={{flexGrow:Math.abs(term)}}/>)}</div><p>{fmt(result.bmr,3)} × {result.factor} ≈ {fmt(result.bmr*result.factor,3)}</p><p className="energy-note">{t.rounded}</p></details>
       <details><summary>{t.compare}</summary><table><thead><tr><th scope="col">{t.activity}</th><th scope="col">{t.multiplier}</th><th scope="col">{t.calories}</th></tr></thead><tbody>{result.activity.map(({factor,calories},i)=><tr key={factor} className={factor===result.factor?"is-current":undefined}><th scope="row">{activity[i]}{factor===result.factor&&` — ${t.chosen}`}</th><td>×{factor}</td><td>{fmt(calories)}</td></tr>)}</tbody></table></details>

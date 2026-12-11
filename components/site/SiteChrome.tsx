@@ -16,7 +16,7 @@ export function SiteHeader({ config, currentPath, path }: Props) {
   return <>
     <a className="skip-link" href="#main-content">{t.skip}</a>
     <header className="ss-header ss-lines" data-chrome="site">
-      <div className="ss-header-row">
+      <div className="ss-header-row ss-container">
         <a className="brand ss-cluster" href="/">
           {config.brandLogo && <img src={config.brandLogo} alt="" width={32} height={32} />}
           <span>{config.brandName}</span>

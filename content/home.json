@@ -1,8 +1,8 @@
 {
-  "title": "Tdee Calculator: Free Daily Calorie Estimate",
-  "description": "Use Tdee Calculator to estimate maintenance calories, compare formulas, and check your daily target. Free, with no account needed.",
-  "h1": "Tdee Calculator: Daily Calories",
-  "heroText": "Find your estimated maintenance calories for a typical day. The full calculation is free, runs in your browser, and requires no account.",
+  "title": "Free TDEE Calculator: Daily Maintenance Calories",
+  "description": "Use this free TDEE calculator to estimate your daily maintenance calories in US or metric units. Compare formulas and activity levels without an account.",
+  "h1": "TDEE Calculator",
+  "heroText": "Use this free TDEE calculator to estimate your daily maintenance calories. It runs in your browser, with no account needed.",
   "ctas": [
     {
       "label": "Calculate",
@@ -14,15 +14,15 @@
     {
       "id": "how-it-works",
       "title": "From Inputs to Calories",
-      "body": "Total daily energy expenditure is the energy you use over a whole day: resting needs, digestion, exercise, and everyday movement. Start with the week you normally live, not the week you plan to start.",
+      "body": "A maintenance calorie calculator estimates your total daily energy expenditure (TDEE): the energy you use at rest, digesting food, and moving. Base it on a typical week.",
       "steps": [
         {
           "title": "Use current measurements",
-          "body": "Start with age, weight, height, and the sex coefficient used by the equation. Use pounds and feet or inches, or kilograms and centimeters. Use your current weight rather than the weight you hope to reach."
+          "body": "Enter your age, current weight, height, and the sex coefficient used by the equation. Choose US or metric units."
         },
         {
           "title": "Count the whole week",
-          "body": "Think about how much you sit, stand, walk, carry, and train. Three workouts in a sitting-heavy week may not describe the same activity as three workouts plus shifts spent walking. A watch's exercise calories are not another number to add on top of an estimate that already includes those sessions."
+          "body": "Count everyday movement as well as workouts. Three workouts in a sitting-heavy week differ from three workouts plus shifts spent walking. Don’t add watch calories for exercise the estimate already counts."
         },
         {
           "title": "Read the maintenance result",
@@ -41,7 +41,7 @@
         },
         {
           "title": "Revised Harris–Benedict",
-          "body": "This equation weights the same basic measurements differently. See [the formula coefficients and sources](/methodology/) to trace the arithmetic."
+          "body": "This equation weights the same basic measurements differently, so its estimate can differ even at the same activity level."
         },
         {
           "title": "Katch–McArdle",
@@ -91,7 +91,7 @@
     {
       "id": "back-to-calculator",
       "title": "Calculate Your Estimate",
-      "body": "Use the calculator above with your own measurements."
+      "body": "Use your own measurements and a typical week of activity."
     }
   ],
   "faq": [
@@ -117,7 +117,7 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "name": "Tdee Calculator",
+        "name": "TDEE Calculator",
         "url": "https://site.example/",
         "applicationCategory": "HealthApplication",
         "operatingSystem": "Web browser",
